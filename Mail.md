@@ -16,7 +16,7 @@ Les employés doivent pouvoir consulter leur mails et en envoyer via un client m
 * E. Solution Procmail : service largement utilisé dans les systèmes UNIX.
 ## Comparatif
 |   | Solution  | Prix par an  | Taille | Backup  | Particularités | Utilisation | Protocol utilisé |
-|---|---|---|---|---| --- | --- | --- | --- |
+|---|---|---|---|---| --- | --- | --- |
 | A  | PostFix  |  Gratuit & Opensource | 4,4MB | Backup MX | Rapide, admin friendly, documentation en français | Mail Transfer Agent | SMTP : 25 & 587 |
 |  B |  Exim |  Gratuit & Opensource | 1,8MB  | Backup MX  |  Flexibilité  | Mail Transfer Agent | SMTP 25 |
 |   C|  Sendmail | Gratuit & Opensource  | 2,1 MB|  Backup MX   | Très critiqué pour sa lenteur, sa complexité et sa maintenance difficile | Mail Transfer Agent | SMTP 25 |
