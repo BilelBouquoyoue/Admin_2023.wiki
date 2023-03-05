@@ -7,13 +7,15 @@ Les employés doivent pouvoir consulter leur mails et en envoyer via un client m
 * Un serveur chargé de l'envoi des mails.
 * Un serveur chargé de la réception et du stockage. 
 
-## Les solutions possibles
+## Les solutions possibles* Dovecot : service développé plus récemment avec de bonnes performances et une bonne sécurité.
 * ## Descriptif des solutions possibles
-* A. Solution PostFix : fondé par Google.
-* B. Solution Exim : fondé par l'université de Cambridge.
-* C. Solution SendMail : service le plus ancien.
-* D. Solution Dovecot : service développé plus récemment avec de bonnes performances et une bonne sécurité.
-* E. Solution Procmail : service largement utilisé dans les systèmes UNIX.
+* Dovecot : service développé plus récemment avec de bonnes performances et une bonne sécurité.
+* PostFix : fondé par Google.
+* SendMail : service le plus ancien.
+* Procmail : service largement utilisé dans les systèmes UNIX.
+* Exim : fondé par l'université de Cambridge.
+
+
 ## Tableau comparatif
 |   | Solution  | Coût annuel  | Taille | Backup  | Particularités | Utilisation | Protocol utilisé |
 |---|---|---|---|---| --- | --- | --- |
