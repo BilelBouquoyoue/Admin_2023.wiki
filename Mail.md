@@ -7,7 +7,7 @@ Les employés doivent pouvoir consulter leur mails et en envoyer via un client m
 * Un serveur chargé de l'envoi des mails.
 * Un serveur chargé de la réception et du stockage. 
 
-## Les solutions possibles* Dovecot : service développé plus récemment avec de bonnes performances et une bonne sécurité.
+## Les solutions possibles* 
 * ## Descriptif des solutions possibles
 * Dovecot : service développé plus récemment avec de bonnes performances et une bonne sécurité.
 * PostFix : fondé par Google.
