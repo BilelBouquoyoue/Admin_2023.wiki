@@ -3,4 +3,4 @@
 ### Notre groupe est composé de trois membres : 
 * Bouquoyoue Bilel
 * Libon Noé
-* Kouhave Serge
+* Kouvahe Serge
