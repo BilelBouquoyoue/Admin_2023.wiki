@@ -2,7 +2,7 @@
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Mail)
 
 # Web
-
+* [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Analyse)
 # Cloud
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Cloud)
 # Schémas réseaux
