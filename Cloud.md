@@ -19,5 +19,10 @@ Les inconvénients incluent la dépendance vis-à-vis de l'infrastructure cloud,
 •	La haute disponibilité : Les hébergeurs cloud sont équipés de systèmes de redondance pour garantir la disponibilité des services. En cas de panne d'un serveur, les ressources sont automatiquement déplacées vers un autre serveur, ce qui minimise les temps d'arrêt.
 •	La réduction des coûts : Il favorise la réduction des coûts d'investissement et d'exploitation en éliminant la nécessité d'acheter et de gérer du matériel informatique, ainsi qu'en permettant une meilleure utilisation des ressources.
 •	Accès facile à distance : Il permet aux utilisateurs d'accéder à leurs applications et données à partir de n'importe quel endroit avec une connexion Internet. Cela offre une grande flexibilité pour les travailleurs distants ou les équipes réparties géographiquement.
- Pour notre projet nous avons choisi l’hébergement cloud car il répond le mieux à nos besoins en termes de flexibilité, scalabilité et de coût.
+ 
+
+Pour notre projet nous avons choisi l’hébergement cloud car il répond le mieux à nos besoins en termes de flexibilité, scalabilité et de coût.
 Pour pouvoir choisir un hébergeur cloud nous nous sommes basés sur la tableau comparatif suivant.
+
+
+A présent nous allons mettre l'accent sur le choix de l'hébergeur cloud et les critères de choix.
