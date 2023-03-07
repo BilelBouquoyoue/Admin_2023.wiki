@@ -19,4 +19,16 @@ Note : le site de vente en ligne et le site de gestion interne sont alimentés p
 * Prix : Comme il s’agit d’un projet réalisé par des étudiants, nous avons des budgets extrêmement limités (voir nuls). Dans ce contexte, nous privilégions les solutions « open source » qui bénéficient d’une bonne réputation et d’une grande communauté de support
 * Support PHP et MySQL : Il s’agit d’un critère essentiel et critique (support des modules PHP/MySQL et sa facilité d’intégration)
 * Sécurité : Il s’agit d’un critère essentiel pour tous les services exposés sur Internet (24/7)
-* Performances : Ce critère est tout à fait secondaire mais il sera quand-même considéré pour le bonne pratique
+* Performances : Ce critère est tout à fait secondaire mais il sera quand-même considéré pour la bonne pratique
+
+# Solutions possibles
+Pour répondre aux besoins fonctionnels exprimés au-dessus, nous aurons besoin d’un ou plusieurs serveurs web pour héberger nos 3 services ainsi que d’une base de données.
+
+Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment répandues selon Wikipédia (https://fr.wikipedia.org/wiki/Serveur_web).
+
+| | _Apache_ | _Nginx_ | _IIS_ |
+| **Licence** | Open source/gratuit | Open source/gratuit | Microsoft/payant |
+| **OS** | UNIX/Windows | Linux/Windows/macOS | Windows/Linux (mais pas idéal) |
+| **Support PHP** | Oui | Oui (mais pas idéal) | Oui |
+| **Sécurité** | Bonne | Excellente | Bonne |
+| **Performances** | Bonne | Trés élevé pour du contenu statique | Bonne |
