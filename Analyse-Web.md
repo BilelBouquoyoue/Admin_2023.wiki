@@ -32,7 +32,7 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 | **OS** | UNIX/Windows | Linux/Windows/macOS | Windows |
 | **Support PHP** | Oui | Oui (mais pas idéal) | Oui |
 | **Sécurité (1)** | Bonne | Excellente | Bonne |
-| **Performances** | Bonne | Trés élevées pour du contenu statique | Bonne |
+| **Performances** | Bonnes | Trés élevées pour du contenu statique | Bonnes |
 
 (1) Les serveurs web génériques (Apache et IIS) qui supportent de nombreux modules s’exposent naturellement à plus de vulnérabilités que les serveurs plus spécifiques (Nginx) qui sont plus limités en fonctionnalités mais donc aussi en vulnérabilité.
 
