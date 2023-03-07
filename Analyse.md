@@ -7,7 +7,7 @@
 -	Accès aux services internes : L’accès aux services internes tels que les adressages et la sécurité d’accès via VPN nous pousse à choisir un hébergeur qui dispose de la connectivité. Il doit aussi avoir des outils de gestions des accès permettent de contrôler d’accès aux services internes.
 -	Développement durable. L’hébergeur cloud doit tenir compte des questions environnementales ; telles que les sources d’énergie renouvelable pour les data center ou un programme de gestion de l’énergie pour la réduction de leur consommation.
 En résumé le choix de l’hébergeur cloud doit répondre aux besoins techniques des technologies à utiliser, de l’accès aux services internes de manière sécurisée et qu’il respecte les critères de développement durable.
-Choix des solutions d’hébergement
+# Choix des solutions d’hébergement
 Il y a plusieurs possibilités d’hébergement à savoir :
 -VPS ( Virtual Privat Server) : C’est un serveur virtuel qui est hébergé sur une infrastructure physique partagée. Chaque utilisateur peut installer ses propres applications et logiciels et peut y avoir accès grâce au root. Les avantages sont la flexibilité, la personnalisation et le coût inférieur par rapport au serveur dédié. Comme inconvénients, la limitation des ressources et des performances et manque de contrôle sur l’infrastructure physique.
 - Hébergement dédié : c’est un serveur physique loué par un seul utilisateur. Il dispose d’un accès root complet et d’un contrôle total sur l’infrastructure. Etant dédié à un seul utilisateur il y a plus de possibilités en termes de performance, le contrôle et de sécurité. Le grand inconvénient est le coût élevé ; à cela s’ajoute le manque de flexibilité, et la complexité de la gestion des serveurs.
