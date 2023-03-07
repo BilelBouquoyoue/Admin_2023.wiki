@@ -26,7 +26,8 @@ Pour répondre aux besoins fonctionnels exprimés au-dessus, nous aurons besoin 
 
 Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment répandues selon Wikipédia (https://fr.wikipedia.org/wiki/Serveur_web).
 
-| - | _Apache_ | _Nginx_ | _IIS_ |
+| | _Apache_ | _Nginx_ | _IIS_ |
+| --- | --- | --- | --- |
 | **Licence** | Open source/gratuit | Open source/gratuit | Microsoft/payant |
 | **OS** | UNIX/Windows | Linux/Windows/macOS | Windows/Linux (mais pas idéal) |
 | **Support PHP** | Oui | Oui (mais pas idéal) | Oui |
