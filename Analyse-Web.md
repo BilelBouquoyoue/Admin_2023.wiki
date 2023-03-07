@@ -29,9 +29,13 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 | | _Apache_ | _Nginx_ | _IIS_ |
 | --- | --- | --- | --- |
 | **Licence** | Open source/gratuit | Open source/gratuit | Microsoft/payant |
-| **OS** | UNIX/Windows | Linux/Windows/macOS | Windows/Linux (mais pas idéal) |
+| **OS** | UNIX/Windows | Linux/Windows/macOS | Windows |
 | **Support PHP** | Oui | Oui (mais pas idéal) | Oui |
 | **Sécurité (1)** | Bonne | Excellente | Bonne |
 | **Performances** | Bonne | Trés élevé pour du contenu statique | Bonne |
 
 (1) Les serveurs web génériques (Apache et IIS) qui supportent de nombreux modules s’exposent naturellement à plus de vulnérabilités que les serveurs plus spécifiques (Nginx) qui sont plus limités en fonctionnalités mais donc aussi en vulnérabilité.
+
+# Choix et justification
+* Nous avons décidé d’éliminer la solution IIS pour son coût et sa limitation d’OS (vu que nous tournons sous Linux).
+* Nous avons décidé d’utiliser Apache car la solution Nginx apporte essentiellement un gain de performance qui n’est pas relevant dans notre cas.
