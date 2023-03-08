@@ -24,5 +24,19 @@ Les inconvénients incluent la dépendance vis-à-vis de l'infrastructure cloud,
 Pour notre projet nous avons choisi l’hébergement cloud car il répond le mieux à nos besoins en termes de flexibilité, scalabilité et de coût.
 Pour pouvoir choisir un hébergeur cloud nous nous sommes basés sur la tableau comparatif suivant.
 
+#Choix de l'hébergeur cloud
+Le choix de notre hébergeur web tient comptes des 3 critères des besoins fonctionnels à savoir:
+* Services de conteneurisations
+* Accès aux services externes
+* Solution basée sur le développement durable
+Les hébergeurs répondants à ses critères sont nombreux cependant nous allons en évoquer que 3 qui sont:
+* AWS:
+Il utilise un service de conteneurisation  appelé Amazon Elastic Container Services (ECS). A cela s'ajoute un service Kubernetes; Amazon Elastic  Kubernetes Services(EKS) qui permet le déploiement, la gestion et la mise en place des applications Kubernetes.
+En ce qui concerne l'accès aux services externes, il offre une connectivité  à des services comme des bases de données, des services de messagerie, des systèmes de stockage et encore plus via Amazon VPC(Virtual Private Cloud) et AWS Direct Connect.
+En matière de développement durable, AWS ne fait pas exception. Il s'y attèle  à la réduction de son empreinte carbone par l'utilisation des énergie renouvelable pour alimenter ses Data Center. Il encourage ces client via des programmes de recyclage de matériels. A cela s'ajoutes pleins de formation presque gratuite pour acquérir plus de compétences.
 
-A présent nous allons mettre l'accent sur le choix de l'hébergeur cloud et les critères de choix.
+* Google Cloud Platform:
+Sesservices de conteneurisations se basent sur Google Kubernetes Engines (GKE) et Google Cloud Run.
+Pour les connectivités externes, il utilise des services comme Google Cloud Interconnect  et Google Virtual 
+DigitalOcean 
+
