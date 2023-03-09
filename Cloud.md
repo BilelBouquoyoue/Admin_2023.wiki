@@ -29,14 +29,14 @@ Le choix de notre hébergeur web tient compte des 3 critères des besoins foncti
 * Accès aux services externes
 * Solution basée sur le développement durable
 Les hébergeurs répondants à ses critères sont nombreux cependant nous allons en évoquer que 3 qui sont:
-* AWS:
-Il utilise un service de conteneurisation  appelé Amazon Elastic Container Services (ECS). A cela s'ajoute un service Kubernetes; Amazon Elastic  Kubernetes Services(EKS) qui permet le déploiement, la gestion et la mise en place des applications Kubernetes.
-En ce qui concerne l'accès aux services externes, il offre une connectivité  à des services comme des bases de données, des services de messagerie, des systèmes de stockage et encore plus via Amazon VPC(Virtual Private Cloud) et AWS Direct Connect.
-En matière de développement durable, AWS ne fait pas exception. Il s'y attèle  à la réduction de son empreinte carbone par l'utilisation des énergie renouvelable pour alimenter ses Data Center. Il encourage ces client via des programmes de recyclage de matériels. A cela s'ajoutes pleins de formation presque gratuite pour acquérir plus de compétences.
-
 * Google Cloud Platform:
 Ses services de conteneurisations se basent sur Google Kubernetes Engines (GKE) et Google Cloud Run.
 Pour les connectivités externes, il utilise des services comme Google Cloud Interconnect  et Google Virtual. Il a comme objectif principal d'atteindre une empreinte carbone nette zéro d'ici 2030.
 
-Microsoft Azure: Azure Kubernetes  Service (AKS) et Azure Container Instances (ACI) gèrent le services de conteneurisation. Pour la connectivité il y a les services externes tels que Azure Virtual Network et Azure ExpressRoute. Microsoft s'est aussi fixé le même objectif pour l'environnement comme Google Cloud Paltform 
+* Microsoft Azure: Azure Kubernetes  Service (AKS) et Azure Container Instances (ACI) gèrent le services de conteneurisation. Pour la connectivité il y a les services externes tels que Azure Virtual Network et Azure ExpressRoute. Microsoft s'est aussi fixé le même objectif pour l'environnement comme Google Cloud Paltform 
+
+* AWS:
+Il utilise un service de conteneurisation  appelé Amazon Elastic Container Services (ECS). A cela s'ajoute un service Kubernetes; Amazon Elastic  Kubernetes Services(EKS) qui permet le déploiement, la gestion et la mise en place des applications Kubernetes.
+En ce qui concerne l'accès aux services externes, il offre une connectivité  à des services comme des bases de données, des services de messagerie, des systèmes de stockage et encore plus via Amazon VPC(Virtual Private Cloud) et AWS Direct Connect.
+En matière de développement durable, AWS ne fait pas exception. Il s'y attèle  à la réduction de son empreinte carbone par l'utilisation des énergie renouvelable pour alimenter ses Data Center. Il encourage ces client via des programmes de recyclage de matériels. A cela s'ajoutes pleins de formation presque gratuite pour acquérir plus de compétences.
 
