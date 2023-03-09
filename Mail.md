@@ -9,11 +9,11 @@ Les employés doivent pouvoir consulter leur mails et en envoyer via un client m
 
 ## Les solutions possibles
 * ## Descriptif des solutions possibles
-* Dovecot : service développé plus récemment avec de bonnes performances et une bonne sécurité.
-* PostFix : fondé par Google.
-* SendMail : service le plus ancien.
-* Procmail : service largement utilisé dans les systèmes UNIX.
-* Exim : fondé par l'université de Cambridge.
+* Dovecot : un service développé plus récemment qui offre de bonnes performances et une sécurité solide.
+* PostFix : un service fondé par Google.
+* SendMail : le service le plus ancien.
+* Procmail : un service largement utilisé dans les systèmes UNIX.
+* Exim : un service fondé par l'Université de Cambridge.
 
 
 ## Tableau comparatif
