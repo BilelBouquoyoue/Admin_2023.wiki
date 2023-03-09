@@ -31,3 +31,10 @@ En ce qui concerne le choix du MTA, nous avons opté pour Postfix car il s'agit 
 Pour le MDA, notre analyse nous a conduit à sélectionner Dovecot comme la solution la plus adaptée. Cette solution présente de nombreux avantages, pour un poids réduit de seulement 2,1 Mo. Elle est régulièrement mise à jour, et offre une documentation en anglais claire et compréhensible. Dovecot est l'un des serveurs IMAP les plus performants tout en offrant la compatibilité avec les formats standard mbox et Maildir. Cette solution est optimisée pour offrir uniquement ce qui est nécessaire pour le client, sans rien de superflu. De plus, Dovecot est capable de gérer certaines erreurs par elle-même, ce qui facilite grandement la maintenance. La migration des données depuis des serveurs IMAP et POP3 existants est également très facile, ce qui confirme sa grande flexibilité. Dovecot se distingue également par sa sécurité, car elle offre une prime de 1000€ aux personnes qui découvrent des failles de sécurité. Enfin, de nombreux plugins sont disponibles pour améliorer la solution, notamment un service de backup exclusif à Dovecot : Doveadm backup.
 
 C'est pour toutes ces raisons que nous avons choisi ces services, qui offrent fiabilité, simplicité, puissance et flexibilité.
+
+## Les sources : 
+* Postfix : https://fr.wikipedia.org/wiki/Postfix
+* Postfix : http://x.guimard.free.fr/postfix/
+* Exim : https://dade2.net/
+* Dovecot : https://www.dovecot.org/
+* Comparaison Exim/Postfix/Sendmail : https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/
