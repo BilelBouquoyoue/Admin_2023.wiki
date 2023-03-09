@@ -22,9 +22,8 @@ Les inconvénients incluent la dépendance vis-à-vis de l'infrastructure cloud,
  
 
 Pour notre projet nous avons choisi l’hébergement cloud car il répond le mieux à nos besoins en termes de flexibilité, scalabilité et de coût.
-Pour pouvoir choisir un hébergeur cloud nous nous sommes basés sur la tableau comparatif suivant.
 
-#Choix de l'hébergeur cloud
+# Choix de l'hébergeur cloud
 Le choix de notre hébergeur web tient comptes des 3 critères des besoins fonctionnels à savoir:
 * Services de conteneurisations
 * Accès aux services externes
@@ -36,7 +35,8 @@ En ce qui concerne l'accès aux services externes, il offre une connectivité  �
 En matière de développement durable, AWS ne fait pas exception. Il s'y attèle  à la réduction de son empreinte carbone par l'utilisation des énergie renouvelable pour alimenter ses Data Center. Il encourage ces client via des programmes de recyclage de matériels. A cela s'ajoutes pleins de formation presque gratuite pour acquérir plus de compétences.
 
 * Google Cloud Platform:
-Sesservices de conteneurisations se basent sur Google Kubernetes Engines (GKE) et Google Cloud Run.
-Pour les connectivités externes, il utilise des services comme Google Cloud Interconnect  et Google Virtual 
-DigitalOcean 
+Ses services de conteneurisations se basent sur Google Kubernetes Engines (GKE) et Google Cloud Run.
+Pour les connectivités externes, il utilise des services comme Google Cloud Interconnect  et Google Virtual. Il a comme objectif principal d'atteindre une empreinte carbone nette zéro d'ici 2030.
+
+Microsoft Azure: Azure Kubernetes  Service (AKS) et Azure Container Instances (ACI) gèrent le services de conteneurisation. Pour la connectivité il y a les services externes tels que Azure Virtual Network et Azure ExpressRoute. Microsoft s'est aussi fixé le même objectif pour l'environnement comme Google Cloud Paltform 
 
