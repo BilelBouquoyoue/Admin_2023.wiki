@@ -24,7 +24,7 @@ Les inconvénients incluent la dépendance vis-à-vis de l'infrastructure cloud,
 Pour notre projet nous avons choisi l’hébergement cloud car il répond le mieux à nos besoins en termes de flexibilité, scalabilité et de coût.
 
 # Choix de l'hébergeur cloud
-Le choix de notre hébergeur web tient comptes des 3 critères des besoins fonctionnels à savoir:
+Le choix de notre hébergeur web tient compte des 3 critères des besoins fonctionnels à savoir:
 * Services de conteneurisations
 * Accès aux services externes
 * Solution basée sur le développement durable
