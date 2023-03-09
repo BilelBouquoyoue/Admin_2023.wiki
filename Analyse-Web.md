@@ -1,10 +1,10 @@
 # Besoins
-Sur base du cahier des charges, nous avons identifiés les services web suivants :
-1. Le portail web public (site vitrine) qui présente les produits de la société Woodytoys
+Sur base du cahier des charges, nous avons identifié les services web suivants :
+### 1. Le portail web public (site vitrine) qui présente les produits de la société Woodytoys
 > * Accessible depuis https://www.woodytoys.be
 > * Page statique en HTML/CSS
 > * Accessible partout depuis Internet
-2. Le site de vente
+### 2. Le site de vente
 > * Accessible depuis https://b2b.woodytoys.be
 > * Site dynamique en PHP/MySQL
 > * Accessible uniquement aux revendeurs B2B au travers d'Internet
