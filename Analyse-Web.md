@@ -24,7 +24,7 @@ Note : le site de vente en ligne et le site de gestion interne sont alimentés p
 # Solutions possibles
 Pour répondre aux besoins fonctionnels exprimés au-dessus, nous aurons besoin d’un ou plusieurs serveurs web pour héberger nos 3 services ainsi que d’une base de données.
 
-Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment répandues selon Wikipédia (https://fr.wikipedia.org/wiki/Serveur_web).
+Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment répandues selon Wikipédia.
 
 | | _Apache_ | _Nginx_ | _IIS_ |
 | --- | --- | --- | --- |
@@ -39,3 +39,9 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 # Choix et justification
 * Nous avons décidé d’éliminer la solution IIS pour son coût et sa limitation d’OS (vu que nous tournons sous Linux).
 * Nous avons décidé d’utiliser Apache car la solution Nginx apporte essentiellement un gain de performance qui n’est pas relevant dans notre cas.
+
+# Sources
+* https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations
+* https://fr.wikipedia.org/wiki/Serveur_web
+* https://www.ibm.com/docs/vi/dsm?topic=microsoft-iis-server
+* https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2016
