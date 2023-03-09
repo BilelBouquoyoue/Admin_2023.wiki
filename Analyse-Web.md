@@ -1,3 +1,5 @@
+## Auteur : Noé Libon
+
 # Besoins
 Sur base du cahier des charges, nous avons identifié les services web suivants :
 ### 1. Le portail web public (site vitrine) qui présente les produits de la société Woodytoys
