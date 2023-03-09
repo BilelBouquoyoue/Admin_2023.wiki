@@ -41,7 +41,7 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 * Nous avons décidé d’utiliser Apache car la solution Nginx apporte essentiellement un gain de performance qui n’est pas relevant dans notre cas.
 
 # Sources
-* https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations
-* https://fr.wikipedia.org/wiki/Serveur_web
-* https://www.ibm.com/docs/vi/dsm?topic=microsoft-iis-server
-* https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2016
+* Apache vs Nginx : https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations
+* Serveurs web : https://fr.wikipedia.org/wiki/Serveur_web
+* IIS : https://www.ibm.com/docs/vi/dsm?topic=microsoft-iis-server
+* IIS (Windows Server 2016) : https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2016
