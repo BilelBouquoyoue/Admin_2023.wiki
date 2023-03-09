@@ -8,7 +8,7 @@ Sur base du cahier des charges, nous avons identifié les services web suivants 
 > * Accessible depuis https://b2b.woodytoys.be
 > * Site dynamique en PHP/MySQL
 > * Accessible uniquement aux revendeurs B2B au travers d'Internet
-3. Le site de gestion interne
+### 3. Le site de gestion interne
 > * Accessible depuis http://woodytoys.lab
 > * Écrit en PHP/MySQL
 > * Accessible au personnel de l'entreprise uniquement au travers de l'intranet
