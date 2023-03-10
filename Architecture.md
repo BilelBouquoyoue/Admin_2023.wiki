@@ -1,2 +1,2 @@
 # Schéma réseau
-![image](https://user-images.githubusercontent.com/56070747/224363966-b5581f04-26e5-4086-81cf-1aea09d11993.png)
+![image](https://user-images.githubusercontent.com/56070747/224364201-440cf0c3-0bf5-4b9b-a596-61c84f0a82bf.png)
