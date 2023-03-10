@@ -28,15 +28,20 @@ Le choix de notre hébergeur web tient compte des 3 critères des besoins foncti
 * Services de conteneurisations
 * Accès aux services externes
 * Solution basée sur le développement durable
-Les hébergeurs répondants à ses critères sont nombreux cependant nous allons en évoquer que 3 qui sont:
-* Google Cloud Platform:
-Ses services de conteneurisations se basent sur Google Kubernetes Engines (GKE) et Google Cloud Run.
-Pour les connectivités externes, il utilise des services comme Google Cloud Interconnect  et Google Virtual. Il a comme objectif principal d'atteindre une empreinte carbone nette zéro d'ici 2030.
+Les hébergeurs répondants à ses critères sont nombreux cependant nous allons en évoquer que 3 qui sont: Amazon Web Service(AWS), Microsoft Azure, Google cloud Platform (GCP).
+Les facteurs de comparaison sont: les services fournis, l'excellent niveau de support, le prix, les options, la redondance des données, la latence la disponibilité des services, la sécurité et l'empreinte carbone.
 
-* Microsoft Azure: Azure Kubernetes  Service (AKS) et Azure Container Instances (ACI) gèrent le services de conteneurisation. Pour la connectivité il y a les services externes tels que Azure Virtual Network et Azure ExpressRoute. Microsoft s'est aussi fixé le même objectif pour l'environnement comme Google Cloud Paltform 
+![image](https://user-images.githubusercontent.com/93136077/224272873-6aee2ab4-ad2c-40f8-ab1f-2638f8df4dc2.png)
+Source :  https://intellipaat.com/blog/aws-vs-azure-vs-google-cloud/
 
-* AWS:
-Il utilise un service de conteneurisation  appelé Amazon Elastic Container Services (ECS). A cela s'ajoute un service Kubernetes; Amazon Elastic  Kubernetes Services(EKS) qui permet le déploiement, la gestion et la mise en place des applications Kubernetes.
-En ce qui concerne l'accès aux services externes, il offre une connectivité  à des services comme des bases de données, des services de messagerie, des systèmes de stockage et encore plus via Amazon VPC(Virtual Private Cloud) et AWS Direct Connect.
-En matière de développement durable, AWS ne fait pas exception. Il s'y attèle  à la réduction de son empreinte carbone par l'utilisation des énergie renouvelable pour alimenter ses Data Center. Il encourage ces client via des programmes de recyclage de matériels. A cela s'ajoutes pleins de formation presque gratuite pour acquérir plus de compétences.
+
+![image](https://user-images.githubusercontent.com/93136077/224273155-dfefecab-9a02-4391-bf62-660af5ba7e04.png)
+Source :  https://intellipaat.com/blog/aws-vs-azure-vs-google-cloud/
+
+![image](https://user-images.githubusercontent.com/93136077/224273232-c7f00768-e2f5-4ce0-9a67-d26fe73eaae2.png)
+Source : https://www.hebergeurcloud.com/comparaison-prix-cloud-aws-contre-microsoft-azure-contre-google-cloud-contre-ibm-cloud/
+
+
+La comparaison de ces 3 fournisseurs montre que chacun a ses forces et ses faiblesses. La plupart du temps ils offrent les même services avec des noms différents. Pour notre travail nous avons choisis AWS car ce dernier au delà 
+
 
