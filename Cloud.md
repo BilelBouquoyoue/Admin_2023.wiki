@@ -1,5 +1,5 @@
 # Besoins fonctionnels
--	Services de conteneurisations
+-	Services de conteneurisation
 -	Accès aux services externes
 -	Solution basée sur le développement durable
 # Besoins techniques
@@ -42,6 +42,6 @@ Source :  https://intellipaat.com/blog/aws-vs-azure-vs-google-cloud/
 Source : https://www.hebergeurcloud.com/comparaison-prix-cloud-aws-contre-microsoft-azure-contre-google-cloud-contre-ibm-cloud/
 
 
-La comparaison de ces 3 fournisseurs montre que chacun a ses forces et ses faiblesses. La plupart du temps ils offrent les mêmes services avec des noms différents. Pour notre travail nous avons choisis AWS car ce dernier au delà la réduction de son empreinte carbone par l'utilisation des énergies renouvelable pour alimenter ses Data Center comme ses concurrents, il encourage ses clients via des programmes de recyclage de matériels. A cela s'ajoute pleins de formation presque gratuite pour acquérir plus de compétences.
+La comparaison de ces 3 fournisseurs montre que chacun a ses forces et ses faiblesses. La plupart du temps ils offrent les mêmes services avec des noms différents. Pour notre travail nous avons choisis AWS car ce dernier au delà la réduction de son empreinte carbone par l'utilisation des énergies renouvelable pour alimenter ses Data Center comme ses concurrents, il encourage ses clients via des programmes de recyclage de matériels. A cela s'ajoute pleins de formations presque gratuites pour acquérir plus de compétences.
 
 
