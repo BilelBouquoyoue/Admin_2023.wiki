@@ -37,7 +37,7 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 | **Sécurité (\*\*\*)** | Bonne | Excellente | Bonne |
 | **Performances** | Bonnes | Trés élevées pour du contenu statique | Bonnes |
 
-(*) Nginx n'est pas idéal pour gérer des requêtes complexes et dynamiques telles que PHP/MySQL.
+(*) Nginx n'est pas idéal pour gérer des requêtes complexes et dynamiques telles que PHP/MySQL (2).
 En effet, il existe essentiellement deux types de serveur web :
 
 * Les serveurs généralistes tels que Apache (process-based) capables de traiter n’importe quel type de requête grâce à l’utilisation de nombreux modules existants. Cela permet notamment de traiter des requêtes complexes, lourdes et dynamique (typiquement accès base de données, etc.)
