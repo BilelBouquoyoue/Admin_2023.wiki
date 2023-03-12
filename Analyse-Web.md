@@ -53,7 +53,5 @@ En effet, il existe essentiellement deux types de serveur web :
 * Nous avons décidé d’utiliser Apache car la solution Nginx apporte essentiellement un gain de performance qui n’est pas relevant dans notre cas.
 
 # Sources
-* Apache vs Nginx : https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations
-* Serveurs web : https://fr.wikipedia.org/wiki/Serveur_web
-* IIS : https://www.ibm.com/docs/vi/dsm?topic=microsoft-iis-server
-* IIS (Windows Server 2016) : https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2016
+(1) Serveurs web : https://fr.wikipedia.org/wiki/Serveur_web
+(2) Apache vs Nginx : https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations
