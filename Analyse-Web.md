@@ -32,20 +32,20 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 | --- | --- | --- | --- |
 | **Licence** | Open source/gratuit | Open source/gratuit | Microsoft/payant |
 | **OS** | UNIX/Windows | Linux/Windows/macOS | Windows |
-| **Support PHP** | Oui | Oui (mais pas idéal)* | Oui (mais pas adapté)(2) |
-| **Support MySQL** | Oui | Oui (mais pas idéal)* | Oui (mais pas adapté)(2) |
-| **Sécurité (1)** | Bonne | Excellente | Bonne |
+| **Support PHP** | Oui | Oui (mais pas idéal)(*) | Oui (mais pas adapté)(**) |
+| **Support MySQL** | Oui | Oui (mais pas idéal)(*) | Oui (mais pas adapté)(**) |
+| **Sécurité (***)** | Bonne | Excellente | Bonne |
 | **Performances** | Bonnes | Trés élevées pour du contenu statique | Bonnes |
 
 \* Il existe essentiellement deux types de serveur web :
 
 * Les serveurs généralistes (process-based) capables de traiter n’importe quel type de requête grâce à l’utilisation de nombreux modules existants. Cela permet notamment de traiter des requêtes complexes, lourdes et dynamique (typiquement accès base de données, etc.)
 
-* Les serveurs nouvelle génération (event-driven) qui ont été conçu pour augmenter les performances et traiter en parallèle des millions de requêtes simples, légères (typiquement du contenu statique tel que pages web statiques, image, etc.)
+(*) Les serveurs nouvelle génération (event-driven) qui ont été conçu pour augmenter les performances et traiter en parallèle des millions de requêtes simples, légères (typiquement du contenu statique tel que pages web statiques, image, etc.)
 
-(1) Les serveurs web génériques (Apache et IIS) qui supportent de nombreux modules s’exposent naturellement à plus de vulnérabilités que les serveurs plus spécifiques (Nginx) qui sont plus limités en fonctionnalités mais donc aussi en vulnérabilité.
+(**) La plateforme IIS est prévue pour tourner avec la suite des produits Microsoft (SQL Server, .NET).
 
-(2) La plateforme IIS est prévue pour tourner avec la suite des produits Microsoft (SQL Server, .NET).
+(***) Les serveurs web génériques (Apache et IIS) qui supportent de nombreux modules s’exposent naturellement à plus de vulnérabilités que les serveurs plus spécifiques (Nginx) qui sont plus limités en fonctionnalités mais donc aussi en vulnérabilité.
 
 # Choix et justification
 * Nous avons décidé d’éliminer la solution IIS pour son coût et sa limitation d’OS (vu que nous tournons sous Linux).
