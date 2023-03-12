@@ -32,12 +32,13 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 | --- | --- | --- | --- |
 | **Licence** | Open source/gratuit | Open source/gratuit | Microsoft/payant |
 | **OS** | UNIX/Windows | Linux/Windows/macOS | Windows |
-| **Support PHP** | Oui | Oui (mais pas idéal) | Oui |
-| **Support MySQL** | Oui | Oui (mais pas idéal) | Oui |
+| **Support PHP** | Oui | Oui (mais pas idéal) | Oui (mais pas adapté)(2) |
+| **Support MySQL** | Oui | Oui (mais pas idéal) | Oui (mais adapté)(2) |
 | **Sécurité (1)** | Bonne | Excellente | Bonne |
 | **Performances** | Bonnes | Trés élevées pour du contenu statique | Bonnes |
 
 (1) Les serveurs web génériques (Apache et IIS) qui supportent de nombreux modules s’exposent naturellement à plus de vulnérabilités que les serveurs plus spécifiques (Nginx) qui sont plus limités en fonctionnalités mais donc aussi en vulnérabilité.
+(2) La plateforme IIS est prévue pour tourner avec la suite des produits Microsoft (SQL Server, .NET).
 
 # Choix et justification
 * Nous avons décidé d’éliminer la solution IIS pour son coût et sa limitation d’OS (vu que nous tournons sous Linux).
