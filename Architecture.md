@@ -1,4 +1,5 @@
 # Schéma réseau
-![image](https://user-images.githubusercontent.com/93136077/224543499-2a8fe037-edce-49a2-8684-cc7d7d727737.png)
+![image](https://user-images.githubusercontent.com/93136077/224543538-8b115164-9fea-47b6-9f4e-6484fe7a27c7.png)
+
 
 
