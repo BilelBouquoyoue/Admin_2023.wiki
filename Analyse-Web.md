@@ -34,7 +34,7 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 | **OS** | UNIX/Windows | Linux/Windows/macOS | Windows |
 | **Support PHP** | Oui | Oui (mais pas idéal)(*) | Oui (mais pas adapté)(**) |
 | **Support MySQL** | Oui | Oui (mais pas idéal)(*) | Oui (mais pas adapté)(**) |
-| **Sécurité (***)** | Bonne | Excellente | Bonne |
+| **Sécurité (\*\*\*)** | Bonne | Excellente | Bonne |
 | **Performances** | Bonnes | Trés élevées pour du contenu statique | Bonnes |
 
 \* Il existe essentiellement deux types de serveur web :
