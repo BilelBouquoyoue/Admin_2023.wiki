@@ -41,9 +41,11 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 
 (2) La plateforme IIS est prévue pour tourner avec la suite des produits Microsoft (SQL Server, .NET).
 
-(3) Il existe essentiellement deux types d’architecture de serveur web :
-* Les serveurs « process-based » qui ont été conçu comme des serveurs génériques capables de traiter n’importe quel type de requête grâce à l’utilisation de nombreux modules. Cela permet notamment de traiter des requêtes complexes, lourdes et dynamique (typiquement accès base de données, etc.)
-* Les serveurs « event-based » qui ont été conçu pour augmenter les performances et traiter en parallèle des millions de requêtes simples, légères et statiques (typiquement du contenu statique tel que pages web statiques, image, etc.)
+(3) Il existe essentiellement deux types de serveur web :
+
+* Les serveurs généralistes (process-based) capables de traiter n’importe quel type de requête grâce à l’utilisation de nombreux modules existants. Cela permet notamment de traiter des requêtes complexes, lourdes et dynamique (typiquement accès base de données, etc.)
+
+* Les serveurs nouvelle génération (event-driven) qui ont été conçu pour augmenter les performances et traiter en parallèle des millions de requêtes simples, légères (typiquement du contenu statique tel que pages web statiques, image, etc.)
 
 
 # Choix et justification
