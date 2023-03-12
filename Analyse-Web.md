@@ -37,11 +37,12 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 | **Sécurité (\*\*\*)** | Bonne | Excellente | Bonne |
 | **Performances** | Bonnes | Trés élevées pour du contenu statique | Bonnes |
 
-(*) Il existe essentiellement deux types de serveur web :
+(*) Nginx n'est pas idéal pour gérer des requêtes complexes et dynamiques telles que PHP/MySQL.
+En effet, il existe essentiellement deux types de serveur web :
 
-* Les serveurs généralistes (process-based) capables de traiter n’importe quel type de requête grâce à l’utilisation de nombreux modules existants. Cela permet notamment de traiter des requêtes complexes, lourdes et dynamique (typiquement accès base de données, etc.)
+* Les serveurs généralistes tels que Apache (process-based) capables de traiter n’importe quel type de requête grâce à l’utilisation de nombreux modules existants. Cela permet notamment de traiter des requêtes complexes, lourdes et dynamique (typiquement accès base de données, etc.)
 
-* Les serveurs nouvelle génération (event-driven) qui ont été conçu pour augmenter les performances et traiter en parallèle des millions de requêtes simples, légères (typiquement du contenu statique tel que pages web statiques, image, etc.)
+* Les serveurs nouvelle génération tels que Nginx (event-driven) qui ont été conçu pour augmenter les performances et traiter en parallèle des millions de requêtes simples, légères (typiquement du contenu statique tel que pages web statiques, image, etc.)
 
 (**) La plateforme IIS est prévue pour tourner avec la suite des produits Microsoft (SQL Server, .NET).
 
