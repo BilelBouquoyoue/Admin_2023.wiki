@@ -26,7 +26,7 @@ Note : le site de vente en ligne et le site de gestion interne sont alimentés p
 # Solutions possibles
 Pour répondre aux besoins fonctionnels exprimés au-dessus, nous aurons besoin d’un ou plusieurs serveurs web pour héberger nos 3 services ainsi que d’une base de données.
 
-Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment répandues selon Wikipédia.
+Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment répandues selon Wikipédia (1).
 
 | | _Apache_ | _Nginx_ | _IIS_ |
 | --- | --- | --- | --- |
