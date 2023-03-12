@@ -52,7 +52,9 @@ En effet, il existe essentiellement deux types de serveur web :
 # Choix et justification
 * Nous avons décidé d’éliminer la solution IIS pour son coût et sa limitation d’OS (vu que nous tournons sous Linux).
 * Nous avons décidé d’utiliser Apache car la solution Nginx apporte essentiellement un gain de performance qui n’est pas relevant dans notre cas.
+En outre, il n'est pas idéal pour gérer des requêtes complexes et dynamiques.
 
 # Sources
 (1) Serveurs web : https://fr.wikipedia.org/wiki/Serveur_web
+
 (2) Apache vs Nginx : https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations
