@@ -38,7 +38,9 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 | **Performances** | Bonnes | Trés élevées pour du contenu statique | Bonnes |
 
 (1) Les serveurs web génériques (Apache et IIS) qui supportent de nombreux modules s’exposent naturellement à plus de vulnérabilités que les serveurs plus spécifiques (Nginx) qui sont plus limités en fonctionnalités mais donc aussi en vulnérabilité.
+
 (2) La plateforme IIS est prévue pour tourner avec la suite des produits Microsoft (SQL Server, .NET).
+
 (3) Il existe essentiellement deux types d’architecture de serveur web :
 * Les serveurs « process-based » qui ont été conçu comme des serveurs génériques capables de traiter n’importe quel type de requête grâce à l’utilisation de nombreux modules. Cela permet notamment de traiter des requêtes complexes, lourdes et dynamique (typiquement accès base de données, etc.)
 * Les serveurs « event-based » qui ont été conçu pour augmenter les performances et traiter en parallèle des millions de requêtes simples, légères et statiques (typiquement du contenu statique tel que pages web statiques, image, etc.)
