@@ -39,8 +39,9 @@ C'est pour toutes ces raisons que nous avons choisi ces services, qui offrent fi
 
 ## Les sources : 
 * (1) Comparaison Exim/Postfix/Sendmail : https://mailtrap.io/blog/postfix-sendmail-exim/ _Consulté le 11/03/2023_
-* Postfix : https://fr.wikipedia.org/wiki/Postfix
-* Postfix : http://x.guimard.free.fr/postfix/
-* Exim : https://dade2.net/
-* Dovecot : https://www.dovecot.org/
-* Comparaison Exim/Postfix/Sendmail : https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/
+* (2) Procmail: https://serverfault.com/questions/876336/is-it-safe-to-use-procmail-in-2017 _Consulté le 10/03/2023_
+* (3) Postfix : https://fr.wikipedia.org/wiki/Postfix _Consulté le 10/03/2023_
+* (4) Postfix : http://x.guimard.free.fr/postfix/ _Consulté le 10/03/2023_
+* (5) Exim : https://dade2.net/ _Consulté le 6/03/2023_
+* (6) Dovecot : https://www.dovecot.org/ _Consulté le 6/03/2023_
+* (7) Comparaison Exim/Postfix/Sendmail : https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/ _Consulté le 6/03/2023_
