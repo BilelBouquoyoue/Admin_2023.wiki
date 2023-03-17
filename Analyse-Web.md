@@ -35,7 +35,7 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 | --- | --- | --- | --- |
 | **Licence** | Open source/gratuit | Open source/gratuit | Microsoft/payant |
 | **OS** | UNIX/Windows | Linux/Windows/macOS | Windows |
-| **Support PHP** | Oui | Oui (*) | Oui (mais pas adapté)(**) |
+| **Support PHP** | Oui | Oui (*) | Oui (mais pas adapté) |
 | **Support MySQL** | Oui | Oui (*) | Oui (mais pas adapté)(**) |
 | **Sécurité (\*\*\*)** | Bonne | Excellente | Bonne |
 | **Performances** | Bonnes | Trés élevées pour du contenu statique | Bonnes |
@@ -47,7 +47,7 @@ En effet, il existe essentiellement deux types de serveur web :
 
 * Les serveurs nouvelle génération tels que Nginx (event-driven) qui ont été conçu pour augmenter les performances et traiter en parallèle des millions de requêtes simples, légères (typiquement du contenu statique tel que pages web statiques, image, etc.) (3)
 
-(**) La plateforme IIS est prévue pour tourner avec la suite des produits Microsoft (SQL Server, .NET).
+(**) La plateforme IIS est prévue pour tourner avec la suite des produits Microsoft (SQL Server, .NET). (4)
 
 (***) Les serveurs web génériques (Apache et IIS) qui supportent de nombreux modules s’exposent naturellement à plus de vulnérabilités que les serveurs plus spécifiques (Nginx) qui sont plus limités en fonctionnalités mais donc aussi en vulnérabilité.
 
@@ -62,3 +62,5 @@ En outre, il n'est pas idéal pour gérer des requêtes complexes et dynamiques.
 (2) Apache vs Nginx : https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations
 
 (3) Architectures : https://www.litespeedtech.com/products/litespeed-web-server/features/event-driven-architecture
+
+(4) IIS : https://www.iis.net/overview
