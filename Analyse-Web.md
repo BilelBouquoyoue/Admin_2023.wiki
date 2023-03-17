@@ -52,9 +52,8 @@ En effet, il existe essentiellement deux types de serveur web :
 (***) Les serveurs web génériques (Apache et IIS) qui supportent de nombreux modules s’exposent naturellement à plus de vulnérabilités que les serveurs plus spécifiques (Nginx) qui sont plus limités en fonctionnalités mais donc aussi en vulnérabilité.
 
 # Choix et justification
-* Nous avons décidé d’éliminer la solution IIS pour son coût et sa limitation d’OS (vu que nous tournons sous Linux). En effet IIS est prévu pour tourner sur du Windows. (5)
+* Nous avons décidé d’éliminer la solution IIS pour son coût et sa limitation d’OS (vu que nous tournons sous Ubuntu). En effet IIS est prévu pour tourner sur du Windows. (5) De plus IIS n'est pas open source et n'est donc pas gratuit, ce qui est problématique pour un projet étudiant.
 * Nous avons décidé d’utiliser Apache car la solution Nginx apporte essentiellement un gain de performance qui n’est pas relevant dans notre cas.
-En outre, il n'est pas idéal pour gérer des requêtes complexes et dynamiques.
 
 # Sources
 (1) Serveurs web : https://fr.wikipedia.org/wiki/Serveur_web
