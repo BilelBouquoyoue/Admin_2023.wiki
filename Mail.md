@@ -19,11 +19,11 @@ Les employés doivent pouvoir consulter leur mails et en envoyer via un client m
 ## Tableau comparatif
 | Solution  | Coût annuel  | Taille | Backup  | Particularités | Utilisation | Protocol utilisé |
 |---|---|---|---| --- | --- | --- |
-| PostFix  |  Gratuit & Opensource | 4,4MB | Backup MX | Rapide, admin friendly, documentation en français | Mail Transfer Agent | SMTP : 25 & 587 |
-|  Exim |  Gratuit & Opensource | 1,8MB  | Backup MX  |  Flexibilité  | Mail Transfer Agent | SMTP 25 |
+| PostFix (3)(4)  |  Gratuit & Opensource | 4,4MB | Backup MX | Rapide, admin friendly, documentation en français | Mail Transfer Agent | SMTP : 25 & 587 |
+|  Exim (5) |  Gratuit & Opensource | 1,8MB  | Backup MX  |  Flexibilité  | Mail Transfer Agent | SMTP 25 |
 |  Sendmail | Gratuit & Opensource  | 2,1 MB|  Backup MX   | Très critiqué pour sa lenteur, sa complexité et sa maintenance difficile | Mail Transfer Agent | SMTP 25 |
 |  Dovecot| Gratuit & Opensource  | 2,1 MB| Doveadm backup  | Hautes performances, admin friendly et bonne sécurité |  Mail Delivery Agent | IMAP : 143, POP3 : 110, IMAPS : 993, POP3S : 993 |
-|  Procmail| Gratuit & Opensource  | 226 KB| les mails sont redirigés vers Mail/user  | Stable mais n'est plus maintenu depuis 2001 |  Mail Delivery Agent | POP3 : 110 , IMAP : 143 | 
+|  Procmail (2)| Gratuit & Opensource  | 226 KB| les mails sont redirigés vers Mail/user  | Stable mais n'est plus maintenu depuis 2001 |  Mail Delivery Agent | POP3 : 110 , IMAP : 143 | 
 
 ### Exim vs Postfix vs Sendmail
 ![image](https://user-images.githubusercontent.com/56070747/225903416-99233be7-599c-4569-8a89-1586f14f18ba.png)
@@ -31,7 +31,7 @@ Les employés doivent pouvoir consulter leur mails et en envoyer via un client m
 
 
 ## Notre choix + justification
-En ce qui concerne le choix du MTA, nous avons opté pour Postfix car il s'agit du service le plus répandu. La documentation en français est un atout considérable, d'autant plus que ce service est connu pour être très facile à administrer. De plus, le fait que le service soit géré par Google inspire confiance et garantit une certaine qualité. Bien que Postfix soit plus lourd que ses concurrents, la différence de poids n'est pas suffisamment importante pour constituer un obstacle majeur. De plus, Postfix est compatible avec le MDA que nous avons choisi, décrit ci-dessous.
+En ce qui concerne le choix du MTA, nous avons opté pour Postfix car il s'agit du service le plus répandu. La documentation en français est un atout considérable, d'autant plus que ce service est connu pour être très facile à administrer(3). De plus, le fait que le service soit géré par Google inspire confiance et garantit une certaine qualité. Bien que Postfix soit plus lourd que ses concurrents, la différence de poids n'est pas suffisamment importante pour constituer un obstacle majeur. De plus, Postfix est compatible avec le MDA que nous avons choisi, décrit ci-dessous.(4)
 
 Pour le MDA, notre analyse nous a conduit à sélectionner Dovecot comme la solution la plus adaptée. Cette solution présente de nombreux avantages, pour un poids réduit de seulement 2,1 Mo. Elle est régulièrement mise à jour, et offre une documentation en anglais claire et compréhensible. Dovecot est l'un des serveurs IMAP les plus performants tout en offrant la compatibilité avec les formats standard mbox et Maildir. Cette solution est optimisée pour offrir uniquement ce qui est nécessaire pour le client, sans rien de superflu. De plus, Dovecot est capable de gérer certaines erreurs par elle-même, ce qui facilite grandement la maintenance. La migration des données depuis des serveurs IMAP et POP3 existants est également très facile, ce qui confirme sa grande flexibilité. Dovecot se distingue également par sa sécurité, car elle offre une prime de 1000€ aux personnes qui découvrent des failles de sécurité. Enfin, de nombreux plugins sont disponibles pour améliorer la solution, notamment un service de backup exclusif à Dovecot : Doveadm backup.
 
