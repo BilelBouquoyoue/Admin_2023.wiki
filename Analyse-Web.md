@@ -17,6 +17,8 @@ Sur base du cahier des charges, nous avons identifié les services web suivants 
 
 Note : le site de vente en ligne et le site de gestion interne sont alimentés par une même DB tournant en MySQL.
 
+![image](https://user-images.githubusercontent.com/82592862/226063154-ab7066e9-9cce-4426-a669-43668be27940.png)
+
 # Critères de comparaison
 * Prix : Comme il s’agit d’un projet réalisé par des étudiants, nous avons des budgets extrêmement limités (voir nuls). Dans ce contexte, nous privilégions les solutions « open source » qui bénéficient d’une bonne réputation et d’une grande communauté de support
 * OS : Dans le cadre u projet, on préfèrera une solution basée sur Linux
