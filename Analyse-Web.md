@@ -33,9 +33,9 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 
 | | _Apache_ | _Nginx_ | _IIS_ |
 | --- | --- | --- | --- |
-| **Licence** | Open source/gratuit | Open source/gratuit | Microsoft/payant |
-| **OS** | UNIX/Windows | Linux/Windows/macOS | Windows |
-| **Support PHP** | Oui | Oui (*) | Oui |
+| **Licence** | Open source/gratuit (6) | Open source/gratuit (7) | Microsoft/payant (4) |
+| **OS** | UNIX/Windows (6) | Linux/Windows/macOS (7) | Windows (5) |
+| **Support PHP** | Oui (8) | Oui (*) (9) | Oui (4) |
 | **Support MySQL** | Oui | Oui (*) | Oui (mais pas adapté)(**) |
 | **Sécurité (\*\*\*)** | Bonne | Excellente | Bonne |
 | **Performances** | Bonnes | Trés élevées pour du contenu statique | Bonnes |
@@ -65,4 +65,12 @@ En outre, il n'est pas idéal pour gérer des requêtes complexes et dynamiques.
 
 (4) IIS : https://www.iis.net/overview
 
-(5) https://en.wikipedia.org/wiki/Internet_Information_Services
+(5) IIS : https://en.wikipedia.org/wiki/Internet_Information_Services
+
+(6) Apache : https://en.wikipedia.org/wiki/Apache
+
+(7) Nginx : https://en.wikipedia.org/wiki/Nginx
+
+(8) Support PHP Apache : https://www.php.net/manual/en/book.apache.php
+
+(9) Support PHP Nginx : https://www.nginx.com/resources/wiki/start/topics/examples/phpfcgi/
