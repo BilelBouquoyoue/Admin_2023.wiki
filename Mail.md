@@ -46,3 +46,4 @@ C'est pour toutes ces raisons que nous avons choisi ces services, qui offrent fi
 * (6) Dovecot : https://www.dovecot.org/ _Consulté le 6/03/2023_
 * (7) Comparaison Exim/Postfix/Sendmail : https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/ _Consulté le 6/03/2023_
 * (8) Dovecot : https://www.logiciel-libre.org/s/dovecot/#:~:text=Dovecot%20est%20donc%20un%20outil,'ensemble%20de%20l'entreprise. _Consulté le 11/03/2023_
+* (9) Sendmail : https://boowiki.info/art/logiciel-multi-plateformes/sendmail.html _Consulté le 11/03/2023_
