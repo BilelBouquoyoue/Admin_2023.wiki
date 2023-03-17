@@ -35,8 +35,8 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 | --- | --- | --- | --- |
 | **Licence** | Open source/gratuit | Open source/gratuit | Microsoft/payant |
 | **OS** | UNIX/Windows | Linux/Windows/macOS | Windows |
-| **Support PHP** | Oui | Oui (mais pas idéal)(*) | Oui (mais pas adapté)(**) |
-| **Support MySQL** | Oui | Oui (mais pas idéal)(*) | Oui (mais pas adapté)(**) |
+| **Support PHP** | Oui | Oui (*) | Oui (mais pas adapté)(**) |
+| **Support MySQL** | Oui | Oui (*) | Oui (mais pas adapté)(**) |
 | **Sécurité (\*\*\*)** | Bonne | Excellente | Bonne |
 | **Performances** | Bonnes | Trés élevées pour du contenu statique | Bonnes |
 
