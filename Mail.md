@@ -19,10 +19,10 @@ Les employés doivent pouvoir consulter leur mails et en envoyer via un client m
 ## Tableau comparatif
 | Solution  | Coût annuel  | Taille | Backup  | Particularités | Utilisation | Protocol utilisé |
 |---|---|---|---| --- | --- | --- |
-| PostFix (3)(4)  |  Gratuit & Opensource | 4,4MB | Backup MX | Rapide, admin friendly, documentation en français | Mail Transfer Agent | SMTP : 25 & 587 |
+| PostFix (4)  |  Gratuit & Opensource | 4,4MB | Backup MX | Rapide, admin friendly, documentation en français | Mail Transfer Agent | SMTP : 25 & 587 |
 |  Exim (5) |  Gratuit & Opensource | 1,8MB  | Backup MX  |  Flexibilité  | Mail Transfer Agent | SMTP 25 |
 |  Sendmail | Gratuit & Opensource  | 2,1 MB|  Backup MX   | Très critiqué pour sa lenteur, sa complexité et sa maintenance difficile | Mail Transfer Agent | SMTP 25 |
-|  Dovecot| Gratuit & Opensource  | 2,1 MB| Doveadm backup  | Hautes performances, admin friendly et bonne sécurité |  Mail Delivery Agent | IMAP : 143, POP3 : 110, IMAPS : 993, POP3S : 993 |
+|  Dovecot (8) | Gratuit & Opensource  | 2,1 MB| Doveadm backup  | Hautes performances, admin friendly et bonne sécurité |  Mail Delivery Agent | IMAP : 143, POP3 : 110, IMAPS : 993, POP3S : 993 |
 |  Procmail (2)| Gratuit & Opensource  | 226 KB| les mails sont redirigés vers Mail/user  | Stable mais n'est plus maintenu depuis 2001 |  Mail Delivery Agent | POP3 : 110 , IMAP : 143 | 
 
 ### Exim vs Postfix vs Sendmail
@@ -45,3 +45,4 @@ C'est pour toutes ces raisons que nous avons choisi ces services, qui offrent fi
 * (5) Exim : https://dade2.net/ _Consulté le 6/03/2023_
 * (6) Dovecot : https://www.dovecot.org/ _Consulté le 6/03/2023_
 * (7) Comparaison Exim/Postfix/Sendmail : https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/ _Consulté le 6/03/2023_
+* (8) Dovecot : https://www.logiciel-libre.org/s/dovecot/#:~:text=Dovecot%20est%20donc%20un%20outil,'ensemble%20de%20l'entreprise. _Consulté le 11/03/2023_
