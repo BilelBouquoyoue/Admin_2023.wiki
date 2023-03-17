@@ -25,6 +25,11 @@ Les employés doivent pouvoir consulter leur mails et en envoyer via un client m
 |  Dovecot| Gratuit & Opensource  | 2,1 MB| Doveadm backup  | Hautes performances, admin friendly et bonne sécurité |  Mail Delivery Agent | IMAP : 143, POP3 : 110, IMAPS : 993, POP3S : 993 |
 |  Procmail| Gratuit & Opensource  | 226 KB| les mails sont redirigés vers Mail/user  | Stable mais n'est plus maintenu depuis 2001 |  Mail Delivery Agent | POP3 : 110 , IMAP : 143 | 
 
+### Exim vs Postfix vs Sendmail
+![image](https://user-images.githubusercontent.com/56070747/225903416-99233be7-599c-4569-8a89-1586f14f18ba.png)
+(1)
+
+
 ## Notre choix + justification
 En ce qui concerne le choix du MTA, nous avons opté pour Postfix car il s'agit du service le plus répandu. La documentation en français est un atout considérable, d'autant plus que ce service est connu pour être très facile à administrer. De plus, le fait que le service soit géré par Google inspire confiance et garantit une certaine qualité. Bien que Postfix soit plus lourd que ses concurrents, la différence de poids n'est pas suffisamment importante pour constituer un obstacle majeur. De plus, Postfix est compatible avec le MDA que nous avons choisi, décrit ci-dessous.
 
@@ -33,6 +38,7 @@ Pour le MDA, notre analyse nous a conduit à sélectionner Dovecot comme la solu
 C'est pour toutes ces raisons que nous avons choisi ces services, qui offrent fiabilité, simplicité, puissance et flexibilité.
 
 ## Les sources : 
+* (1) Comparaison Exim/Postfix/Sendmail : https://mailtrap.io/blog/postfix-sendmail-exim/ _Consulté le 11/03/2023_
 * Postfix : https://fr.wikipedia.org/wiki/Postfix
 * Postfix : http://x.guimard.free.fr/postfix/
 * Exim : https://dade2.net/
