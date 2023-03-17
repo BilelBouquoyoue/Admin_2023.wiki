@@ -38,7 +38,7 @@ Nous comparons ci-dessous les 3 solutions de serveur web les plus fréquemment r
 | **Support PHP** | Oui (8) | Oui (*) (9) | Oui (4) |
 | **Support MySQL** | Oui | Oui (*) | Oui (mais pas adapté)(**) |
 | **Sécurité (\*\*\*)** | Bonne | Excellente | Bonne |
-| **Performances** | Bonnes | Trés élevées pour du contenu statique | Bonnes |
+| **Performances** | Bonnes (2) | Trés élevées pour du contenu statique (2) | Bonnes (5) |
 
 (*) Nginx n'est pas idéal pour gérer des requêtes complexes et dynamiques telles que PHP/MySQL (2).
 En effet, il existe essentiellement deux types de serveur web :
