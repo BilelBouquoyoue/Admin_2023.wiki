@@ -37,6 +37,16 @@ Pour le MDA, notre analyse nous a conduit à sélectionner Dovecot comme la solu
 
 C'est pour toutes ces raisons que nous avons choisi ces services, qui offrent fiabilité, simplicité, puissance et flexibilité.
 
+## Éléments de configuration pour installer Postfix
+- [ ] Vérifier le bon fonctionnement du service DNS.
+- [ ] Ajouter le serveur MX pour le DNS dans le SOA.
+- [ ]  Installer Postfix et configurer le serveur en tant que SMTP ou SMTPS pour le chiffrement.
+- [ ]  Installer Dovecot et configurer le serveur en tant que POP3 et IMAP, ou POP3S et IMAPS pour le chiffrement.
+- [ ]  Attribuer une adresse mail à chaque employé.
+- [ ]  Créer les addresses contact@woodytoys.be et b2b@woodytoys.be.
+- [ ]  Vérifier que les emails sont accessibles depuis l'entreprise et de l'extérieur.
+- [ ]  Vérifier que les emails peuvent être envoyés depuis l'entreprise et de l'extérieur.
+
 ## Les sources : 
 * (1) Comparaison Exim/Postfix/Sendmail : https://mailtrap.io/blog/postfix-sendmail-exim/ _Consulté le 11/03/2023_
 * (2) Procmail: https://serverfault.com/questions/876336/is-it-safe-to-use-procmail-in-2017 _Consulté le 10/03/2023_
