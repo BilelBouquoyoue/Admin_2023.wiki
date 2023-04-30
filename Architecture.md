@@ -3,8 +3,8 @@
 
 | | _SOA public_ | _Web public_ | _Mail public_ | _SOA interne_ | _Web interne_ | _Mail interne_ | _Résolveur_ | _DB_ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Protocole** | DNS | HTTP | SMTP + IMAP | DNS | HTTP + HTTPS | SMTPS | DNS | MySQL |
-| **Port** | 53 (UDP + TCP) | 80 (TCP) | 25 (TCP) + 143 (TCP) | 53 (UDP + TCP) | 80 (TCP) + 443 (TCP) | 587 (TCP) | 53 (UDP + TCP) | 3306 (TCP) |
+| **Protocole** | DNS | HTTP + HTTPS | SMTPS | DNS | HTTP | SMTP + IMAP | DNS | MySQL |
+| **Port** | 53 (UDP + TCP) | 80 (TCP) + 443 (TCP) | 587 (TCP) | 53 (UDP + TCP) | 80 (TCP) | 25 (TCP) + 143 (TCP) | 53 (UDP + TCP) | 3306 (TCP) |
 
 # Explication 
 Le réseau global de Woodytoys est 10.10.0.0/16. Il est divisé en sous-réseaux:
