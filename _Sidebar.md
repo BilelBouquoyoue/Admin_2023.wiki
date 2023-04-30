@@ -11,7 +11,7 @@
 * Sécurité
 
 # Web
-* [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Analyse-Web)
+* [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Analyse-web)
 * Configuration
 * Documentation
 * Sécurité
