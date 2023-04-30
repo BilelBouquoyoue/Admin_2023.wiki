@@ -1,10 +1,18 @@
-# DNS SOA
+# Architecture
+* [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Architecture)
+
+# Cloud
+* [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Cloud)
+* Sources
+
+# Services internes
 * Analyse
 * Configuration
 * Documentation
 * Sécurité
-# Mail 
-* [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Mail)
+
+# DNS
+* Analyse
 * Configuration
 * Documentation
 * Sécurité
@@ -14,8 +22,9 @@
 * Configuration
 * Documentation
 * Sécurité
-# Cloud
-* [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Cloud)
-* Sources
-# Schémas réseaux
-* [Schéma](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Architecture#sch%C3%A9ma-r%C3%A9seau)
+
+# Mail 
+* [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Mail)
+* Configuration
+* Documentation
+* Sécurité
