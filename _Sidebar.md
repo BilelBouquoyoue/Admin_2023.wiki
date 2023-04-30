@@ -5,12 +5,6 @@
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Cloud)
 * Sources
 
-# Services internes
-* Analyse
-* Configuration
-* Documentation
-* Sécurité
-
 # DNS
 * Analyse
 * Configuration
