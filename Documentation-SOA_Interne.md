@@ -18,8 +18,11 @@ Plus d'information sur l'analyse DNS: (lien vers la page analyse dns)
 
 *  woodytoys.lab
 
+
 $ORIGIN woodytoys.lab.
+
 $TTL 86400
+
 @     IN     SOA    ns.woodytoys.lab.     hostmaster.woodytoys.lab. (
                     2001062501 ; serial
                     21600      ; refresh after 6 hours
@@ -28,6 +31,7 @@ $TTL 86400
                     86400 )    ; minimum TTL of 1 day
       IN     NS     ns.woodytoys.lab.
       IN     MX     10      mail.woodytoys.lab.
+
 
 ns           IN     A       10.10.2.2
 www          IN     A       10.10.2.3
@@ -40,6 +44,8 @@ Woodytoys.lab.zone, référence le fichier zone de configuration.  Un fichier de
 *NS(Name Server): Spécifie le nom du serveur de noms autorisé pour un domaine donné.
 * SOA(Start Of Authority): Spécifie les informations d'autorité pour un domaine.
 *TXT(Text): Stock du texte libre associé à un nom de domaine, par exemple pour ajouter des informations de validation de propriété de domaine ou pour spécifier des politiques de sécurité.
+
+
 Il en existe d'autres comme, SRV(Service), PTR(Pointer), SPF(Sender Policy Framework), etc.
 CNAME
 
