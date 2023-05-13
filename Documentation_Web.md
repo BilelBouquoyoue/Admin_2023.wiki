@@ -13,7 +13,7 @@ web/
 
      ├── index.php
 
-   └── www-woodytoys-lab.conf
+     └── www-woodytoys-lab.conf
 
 
 Dans le fichier apache2.conf 
