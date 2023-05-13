@@ -32,7 +32,7 @@ CNAME
 [Plus d'info sur ](https://www.cloudflare.com/fr-fr/learning/dns/dns-records/)
 
 
-[Woodytoys.lab.reverse.zone](https://github.com/BilelBouquoyoue/Admin_2023/wiki/woodytoys.lab.reverse.zone)La zone inversée, traduit une adresse ip en noms de domaine
+[Woodytoys.lab.reverse.zone](https://github.com/BilelBouquoyoue/Admin_2023/wiki/woodytoys.lab.reverse.zone): La zone inversée, traduit une adresse ip en noms de domaine
 
     
 [named.conf](https://github.com/BilelBouquoyoue/Admin_2023/wiki/named.conf): Contient la configuration globale du service DNS du serveur de noms primaire et regroupe les autres fichiers de configuration.
