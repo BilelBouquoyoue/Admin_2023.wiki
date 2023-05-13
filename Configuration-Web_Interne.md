@@ -19,8 +19,15 @@ Dans le fichier woodytoys.lab.zone, ajouter la ligne suivante:
 sudo apt-get install mariadb
 mysql -u root -p
 
-Pour la db, se connecter à mysql et le créer le fichier sql contenant les lignes suivantes:
+Pour la db, se connecter à mysql et exécuter les lignes suivantes:[init.sql](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Fichier-sql)
 
+* Code PHP et HTML dans le dossier /var/www/
+Dans mon Dockerfile du dossier web j'exécute les commandes suivantes pour copier les fichiers au bon emplacement.
 
+    COPY ./index.php /var/www/html/
+    COPY ./www-woodytoys-lab.conf /etc/apache2/sites-available/
+    COPY ./apache2.conf /etc/apache2/
+
+index.php:
 
 
