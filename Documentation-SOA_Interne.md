@@ -45,3 +45,5 @@ Woodytoys.lab.zone, référence le fichier zone de configuration.  Un fichier de
 Il en existe d'autres comme, SRV(Service), PTR(Pointer), SPF(Sender Policy Framework), etc.
 CNAME
 
+
+[Plus d'info sur ](https://www.cloudflare.com/fr-fr/learning/dns/dns-records/)
