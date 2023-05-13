@@ -17,8 +17,6 @@ Plus d'information sur l'analyse DNS: (lien vers la page analyse dns)
      └── Dockerfile  
 
 woodytoys.lab.zone
-
-
     $ORIGIN woodytoys.lab.
     $TTL 86400
     @     IN     SOA    ns.woodytoys.lab.     hostmaster.woodytoys.lab. (
