@@ -1,0 +1,15 @@
+    myhostname = mail.woodytoys.lab
+    mydomain = woodytoys.lab
+
+    myorigin = $mydomain
+
+    mydestination = $myhostname localhost.$mydomain localhost $mydomain
+
+    smtpd_banner = $myhostname ESMTP $mail_name
+
+    mynetworks = 10.10.0.0/16 127.0.0.0/8 [::1]/128
+    smtpd_relay_restrictions = permit_mynetworks, reject
+
+    maillog_file=/var/log/postfix.log
+
+    home_mailbox = Maildir/
