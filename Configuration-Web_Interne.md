@@ -27,7 +27,8 @@ Dans mon Dockerfile du dossier web j'exécute les commandes suivantes pour copie
     COPY ./index.php /var/www/html/
     COPY ./www-woodytoys-lab.conf /etc/apache2/sites-available/
     COPY ./apache2.conf /etc/apache2/
+Le fichier [index.php](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Index.php) est copié dans /var/www/html 
 
-index.php:
-
-
+## Sources:
+(https://www.cloudways.com/blog/connect-mysql-with-php/#databaseconnection)
+(https://doc.ubuntu-fr.org/apache2)
