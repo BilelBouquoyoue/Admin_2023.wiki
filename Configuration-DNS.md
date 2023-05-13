@@ -93,35 +93,25 @@ logging {
         };
 };
 
-    woodytoys.lab.zone # Zone qui traduit les noms de domaine en adresse ip
+woodytoys.lab.zone # Zone qui traduit les noms de domaine en adresse ip
 
 
-$ORIGIN woodytoys.lab.
-
-$TTL 86400
-
-@     IN     SOA    ns.woodytoys.lab.     hostmaster.woodytoys.lab. (
+   $ORIGIN woodytoys.lab.
+   $TTL 86400
+   @     IN     SOA    ns.woodytoys.lab.     hostmaster.woodytoys.lab. (
                     2001062501 ; serial
-
                     21600      ; refresh after 6 hours
-
                     3600       ; retry after 1 hour
-
                     604800     ; expire after 1 week
-
                     86400 )    ; minimum TTL of 1 day
-
       IN     NS     ns.woodytoys.lab.
-
       IN     MX     10      mail.woodytoys.lab.
+   ns           IN     A       10.10.2.2
+   www          IN     A       10.10.2.3
+   mail         IN     A       10.10.2.4
 
 
-ns           IN     A       10.10.2.2
-www          IN     A       10.10.2.3
-mail         IN     A       10.10.2.4
-
-
-    woodytoys.lab.reverse.zone # Zone reverse traduit les ip en nom de domaine
+woodytoys.lab.reverse.zone # Zone reverse traduit les ip en nom de domaine
 
 
 $ORIGIN 2.10.10.in-addr.arpa.
