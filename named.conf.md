@@ -53,7 +53,6 @@
 	notify no;
    };
 
-
     logging {
         channel "misc" {
             file "/var/log/named/misc.log" versions 4 size 4m;
@@ -73,5 +72,5 @@
         category queries {
             "query";
         };
-   };
+     };
 
