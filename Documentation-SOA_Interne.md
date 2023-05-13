@@ -6,15 +6,11 @@ Plus d'information sur l'analyse DNS: (lien vers la page analyse dns)
 
 * Arborescence SOA interne
 
-/
-
-├── named.conf
-
-├── woodytoys.lab.zone
-
-├── woodytoys.lab.reverse.zone
-
-└── Dockerfile  
+    /
+     ├── named.conf
+     ├── woodytoys.lab.zone
+     ├── woodytoys.lab.reverse.zone
+     └── Dockerfile  
 
 woodytoys.lab.zone
 
