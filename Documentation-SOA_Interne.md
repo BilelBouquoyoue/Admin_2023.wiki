@@ -34,7 +34,8 @@ woodytoys.lab.zone
     mail         IN     A       10.10.2.4
 
 
-Woodytoys.lab.zone, référence le fichier zone de configuration.  Un fichier de zone direct permet de traduire un nom domaine en adresse ip. Autrement il fait correspondre  une adresse ip à chaque serveur de nom. Ce fichier contient des enregistrements de type * A(Adress): Associe un nom de domaine à une adresse IPv4
+Woodytoys.lab.zone, référence le fichier zone de configuration.  Un fichier de zone direct permet de traduire un nom domaine en adresse IP. Autrement il fait correspondre  une adresse ip à chaque serveur de nom. Ce fichier contient des enregistrements de type 
+* A(Adress): Associe un nom de domaine à une adresse IPv4
 * AAAA(IPv6 Adress): Associe un nom de domaine à une adresse IPv4
 * MX(Mail Exchange): spécifie le serveur de messagerie (SMTP) responsable de la distribution des e-mail pour un domaine
 *NS(Name Server): Spécifie le nom du serveur de noms autorisé pour un domaine donné.
