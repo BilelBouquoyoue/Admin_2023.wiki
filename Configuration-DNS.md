@@ -1,6 +1,6 @@
 # Dockerfile content
-# Utilise l'image Ubuntu 22.04 comme image de base
-FROM ubuntu:22.04          
+
+FROM ubuntu:22.04       # Utilise l'image Ubuntu 22.04 comme image de base   
 
  # Définit une variable d'argument "DEBIAN_FRONTEND" qui sera utilisée pour désactiver les prompts interactifs pendant l'installation des paquets
 ARG DEBIAN_FRONTEND=noninteractive 
