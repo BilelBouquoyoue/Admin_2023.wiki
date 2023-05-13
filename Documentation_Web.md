@@ -1,19 +1,13 @@
 # Arborescence des fichiers
 database/
-
-├── init.sql
-
-├── Dockerfile
+        ├── init.sql
+        ├── Dockerfile
 
 web/
-
-├── apache.conf
-
-├── Dockerfile
-
-├── index.php
-
-└── www-woodytoys-lab.conf
+   ├── apache.conf
+   ├── Dockerfile
+   ├── index.php
+   └── www-woodytoys-lab.conf
 
 Dans le fichier apache2.conf 
     <Directory />
