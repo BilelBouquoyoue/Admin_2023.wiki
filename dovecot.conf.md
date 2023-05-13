@@ -1,0 +1,21 @@
+    protocols = imap
+
+    passdb {
+      driver = shadow
+    }
+    userdb {
+       driver = passwd
+    }
+
+    mail_privileged_group = mail
+
+    # %d = nom de domaine | %u = nom d'utilisateur
+
+    ssl=no
+    disable_plaintext_auth = no
+    log_path=/var/log/dovecot.log
+    auth_verbose = yes 
+    auth_verbose_passwords = yes
+    auth_debug = yes 
+    auth_debug_passwords = yes 
+    mail_debug = yes
