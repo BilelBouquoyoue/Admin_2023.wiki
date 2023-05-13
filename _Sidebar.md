@@ -1,5 +1,5 @@
 # Architecture
-* [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Architecture)
+* [Schéma réseaux](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Architecture)
 
 # Cloud
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Cloud)
