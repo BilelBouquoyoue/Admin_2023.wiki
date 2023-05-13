@@ -6,7 +6,7 @@
 
 # DNS
 * Analyse
-* Configuration
+* [Configuration] (https://github.com/BilelBouquoyoue/Admin_2023/wiki/Configuration-DNS_interne)
 * Documentation
 * Sécurité
 
