@@ -90,10 +90,8 @@ index.php
 
 		$conn->close();
 		?>
-	    </body>2222
+	    </body>
     </html>
-
-
 # Maintenance
 
 ### Mise à jour d'Apache2
