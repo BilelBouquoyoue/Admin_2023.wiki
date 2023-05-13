@@ -50,7 +50,7 @@
 	file "/etc/bind/woodytoys.lab.reverse.zone";
 	allow-update { none; };
 	notify no;
-   };
+      };
 
     logging {
         channel "misc" {
