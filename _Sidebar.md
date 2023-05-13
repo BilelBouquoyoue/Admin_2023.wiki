@@ -12,7 +12,7 @@
 
 # Web
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Analyse-web)
-* Configuration
+* [Configuration](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Configuration-Web_Interne)
 * [Documentation](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Documentation_Web)
 * Sécurité
 
