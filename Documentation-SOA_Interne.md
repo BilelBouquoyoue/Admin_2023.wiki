@@ -21,26 +21,26 @@ woodytoys.lab.zone
 
 $ORIGIN woodytoys.lab.
 
-$TTL 86400
+    $TTL 86400
 
-@     IN     SOA    ns.woodytoys.lab.     hostmaster.woodytoys.lab. (
-                    2001062501 ; serial
+    @     IN     SOA    ns.woodytoys.lab.     hostmaster.woodytoys.lab. (
+                        2001062501 ; serial
 
-                    21600      ; refresh after 6 hours
+                        21600      ; refresh after 6 hours
 
-                    3600       ; retry after 1 hour
+                        3600       ; retry after 1 hour
 
-                    604800     ; expire after 1 week
+                        604800     ; expire after 1 week
 
-                    86400 )    ; minimum TTL of 1 day
+                        86400 )    ; minimum TTL of 1 day
 
-      IN     NS     ns.woodytoys.lab.
+          IN     NS     ns.woodytoys.lab.
 
-      IN     MX     10      mail.woodytoys.lab.
+          IN     MX     10      mail.woodytoys.lab.
 
-ns           IN     A       10.10.2.2
-www          IN     A       10.10.2.3
-mail         IN     A       10.10.2.4
+    ns           IN     A       10.10.2.2
+    www          IN     A       10.10.2.3
+    mail         IN     A       10.10.2.4
 
 
 Woodytoys.lab.zone, référence le fichier zone de configuration.  Un fichier de zone direct permet de traduire un nom domaine en adresse ip. Autrement il fait correspondre  une adresse ip à chaque serveur de nom. Ce fichier contient des enregistrements de type * A(Adress): Associe un nom de domaine à une adresse IPv4
