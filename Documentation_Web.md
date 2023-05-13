@@ -89,10 +89,8 @@ index.php
 
 		$conn->close();
 		?>
-
 	</body>
 </html>
-
 
 
 # Maintenance
