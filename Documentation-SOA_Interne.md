@@ -8,8 +8,11 @@ Plus d'information sur l'analyse DNS: (lien vers la page analyse dns)
 
     /
      ├── named.conf
+
      ├── woodytoys.lab.zone
+
      ├── woodytoys.lab.reverse.zone
+
      └── Dockerfile  
 
 woodytoys.lab.zone
