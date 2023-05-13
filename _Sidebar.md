@@ -7,7 +7,7 @@
 # DNS
 * Analyse
 * [Configuration](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Configuration-DNS_interne)
-* Documentation
+* [Documentation](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Documentation-SOA_Interne)
 * Sécurité
 
 # Web
