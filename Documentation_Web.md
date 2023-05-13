@@ -10,6 +10,7 @@ web/
    └── www-woodytoys-lab.conf
 
 Dans le fichier apache2.conf 
+
     <Directory />
             Options FollowSymLinks
             AllowOverride None
