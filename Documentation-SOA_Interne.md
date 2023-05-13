@@ -8,14 +8,19 @@ Plus d'information sur l'analyse DNS: (lien vers la page analyse dns)
 
 /
 ├── named.conf
+
 ├── woodytoys.lab.zone
+
 ├── woodytoys.lab.reverse.zone
+
 └── Dockerfile  
 
 *  woodytoys.lab
 
 $ORIGIN woodytoys.lab.
+
 $TTL 86400
+
 @     IN     SOA    ns.woodytoys.lab.     hostmaster.woodytoys.lab. (
                     2001062501 ; serial
                     21600      ; refresh after 6 hours
