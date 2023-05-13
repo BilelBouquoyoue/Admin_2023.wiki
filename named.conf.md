@@ -38,7 +38,6 @@
         notify no;
     };
 
-
     zone "woodytoys.lab" IN {
 	type master;
 	file "/etc/bind/woodytoys.lab.zone";
