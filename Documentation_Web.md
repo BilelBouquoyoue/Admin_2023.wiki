@@ -7,11 +7,11 @@ database/
 
 web/
 
-   ├── apache.conf
+     ├── apache.conf
 
-   ├── Dockerfile
+     ├── Dockerfile
 
-   ├── index.php
+     ├── index.php
 
    └── www-woodytoys-lab.conf
 
