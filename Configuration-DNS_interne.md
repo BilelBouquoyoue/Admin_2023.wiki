@@ -2,17 +2,16 @@
 
 * Installation sur le serveur à base de: Ubuntu 22.04
 
-    apt-get update && apt-get upgrade -y  # Met à jour la liste des paquets disponibles et met à jour les paquets existants sur l'image
+    * apt-get update && apt-get upgrade -y   # Met à jour la liste des paquets disponibles et met à jour les paquets existants sur l'image
 
-    apt-get install tzdata net-tools iputils-ping dnsutils curl vim -y  # Installe les paquets tzdata, net-tools, iputils-ping, dnsutils, curl et vim sur 
-    l'image
+    * apt-get install tzdata net-tools iputils-ping dnsutils curl vim -y  # Installe les paquets tzdata, net-tools, iputils-ping, dnsutils, curl et vim sur l'image
 
-    ENV TZ="Europe/Brussels"  # Définit la variable d'environnement "TZ" avec la valeur "Europe/Brussels", ce qui définira le fuseau horaire par défaut 
+    * ENV TZ="Europe/Brussels"  # Définit la variable d'environnement "TZ" avec la valeur "Europe/Brussels", ce qui définira le fuseau horaire par défaut 
     du conteneur sur Bruxelles
 
-    apt-get install bind9 -y  # Installe le paquet bind9 sur l'image, qui est un serveur DNS populaire
+    * apt-get install bind9 -y  # Installe le paquet bind9 sur l'image, qui est un serveur DNS populaire
 
-    mkdir -p /var/log/named/  # Crée un répertoire pour stocker les journaux de Bind
+    * mkdir -p /var/log/named/  # Crée un répertoire pour stocker les journaux de Bind
 
 * Configuration du serveur
 
