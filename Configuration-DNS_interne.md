@@ -16,13 +16,13 @@
 
 * Configuration du serveur
 
-    *Fichier de configuration
+    * Fichier de configuration
 
-        [named.conf](https://github.com/BilelBouquoyoue/Admin_2023/wiki/named.conf) # Définit les paramètres de fonctionnement du serveur DNS et les informations sur la zone:
+        * [named.conf](https://github.com/BilelBouquoyoue/Admin_2023/wiki/named.conf) # Définit les paramètres de fonctionnement du serveur DNS et les informations sur la zone:
 
-        [woodytoys.lab.zone](https://github.com/BilelBouquoyoue/Admin_2023/wiki/woodytoys.lab.zone/) # Zone qui traduit les noms de domaine en adresse ip
+        * [woodytoys.lab.zone](https://github.com/BilelBouquoyoue/Admin_2023/wiki/woodytoys.lab.zone/) # Zone qui traduit les noms de domaine en adresse ip
 
-        [woodytoys.lab.reverse.zone](https://github.com/BilelBouquoyoue/Admin_2023/wiki/woodytoys.lab.reverse.zone) # Zone reverse traduit les ip en nom de domaine
+        * [woodytoys.lab.reverse.zone](https://github.com/BilelBouquoyoue/Admin_2023/wiki/woodytoys.lab.reverse.zone) # Zone reverse traduit les ip en nom de domaine
 
 
 # Mise en place du service 
