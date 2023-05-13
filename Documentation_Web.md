@@ -94,11 +94,11 @@ index.php
 </html>
 
 # Maintenance
+
 ### Mise à jour d'Apache2
 1. Déplacer vous dans le dossier /etc/apache2/ et modifier le fichier apache2.conf
 cd /etc/apache2.conf
 nano apaache2.conf
-
 
 2.Mettre à jour le conteneur et redémarrer le service apache2
 sudo apt update && apt upgrade
