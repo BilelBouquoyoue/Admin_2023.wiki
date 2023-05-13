@@ -41,15 +41,34 @@ Woodytoys.lab.zone, référence le fichier zone de configuration.  Un fichier de
 * SOA(Start Of Authority): Spécifie les informations d'autorité pour un domaine.
 *TXT(Text): Stock du texte libre associé à un nom de domaine, par exemple pour ajouter des informations de validation de propriété de domaine ou pour spécifier des politiques de sécurité.
 
-
 Il en existe d'autres comme, SRV(Service), PTR(Pointer), SPF(Sender Policy Framework), etc.
 CNAME
-
 
 [Plus d'info sur ](https://www.cloudflare.com/fr-fr/learning/dns/dns-records/)
 
 
-named.conf
+Woodytoys.lab.reverse.zone: La zone inversée, traduit une adresse ip en noms de domaine
+
+    $ORIGIN 2.10.10.in-addr.arpa.
+    $TTL 86400
+    @     IN     SOA    ns.woodytoys.lab.     hostmaster.woodytoys.lab. (
+                        2001062501 ; serial
+                        21600      ; refresh after 6 hours
+                        3600       ; retry after 1 hour
+                        604800     ; expire after 1 week
+                        86400 )    ; minimum TTL of 1 day
+
+          IN     NS     ns.woodytoys.lab.
+
+    2     IN     PTR    ns.woodytoys.lab.
+    3     IN     PTR    www.woodytoys.lab.
+    4     IN     PTR    mail.woodytoys.lab.
+
+
+
+
+
+named.conf: Contient la configuration globale du service DNS du serveur de noms primaire et regroupe les autres fichiers de configuration.
 
     options {
             directory "/var/cache/bind";
