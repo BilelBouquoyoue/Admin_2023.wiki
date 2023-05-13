@@ -6,14 +6,14 @@
 
 # DNS
 * Analyse
-* [Configuration](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Configuration-DNS_interne)
-* [Documentation](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Documentation-SOA_Interne)
+* [Configuration](https://github.com/BilelBouquoyoue/Admin_2023/wiki/ConfigurationDnsInterne)
+* [Documentation](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationSoaInterne)
 * Sécurité
 
 # Web
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Analyse-web)
-* [Configuration](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Configuration-Web_Interne)
-* [Documentation](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Documentation_Web)
+* [Configuration](https://github.com/BilelBouquoyoue/Admin_2023/wiki/ConfigurationWebInterne)
+* [Documentation](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationWebInterne)
 * Sécurité
 
 # Mail 
