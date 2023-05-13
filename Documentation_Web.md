@@ -16,7 +16,7 @@ web/
      └── www-woodytoys-lab.conf
 
 
-Dans le fichier apache2.conf 
+apache2.conf 
 
     <Directory />
             Options FollowSymLinks
@@ -89,7 +89,7 @@ index.php
 
 		$conn->close();
 		?>
-	</body>
+	</body>2222
 </html>
 
 
