@@ -16,22 +16,9 @@ Plus d'information sur l'analyse DNS: (lien vers la page analyse dns)
 
      └── Dockerfile  
 
-woodytoys.lab.zone
+[woodytoys.lab.zone](https://github.com/BilelBouquoyoue/Admin_2023/wiki/woodytoys.lab.zone)
 
-    $ORIGIN woodytoys.lab.
-    $TTL 86400
-    @     IN     SOA    ns.woodytoys.lab.     hostmaster.woodytoys.lab. (
-                        2001062501 ; serial
-                        21600      ; refresh after 6 hours
-                        3600       ; retry after 1 hour
-                        604800     ; expire after 1 week
-                        86400 )    ; minimum TTL of 1 day
-          IN     NS     ns.woodytoys.lab.
-          IN     MX     10      mail.woodytoys.lab.
-
-    ns           IN     A       10.10.2.2
-    www          IN     A       10.10.2.3
-    mail         IN     A       10.10.2.4
+    
 
 
 Woodytoys.lab.zone, référence le fichier zone de configuration.  Un fichier de zone direct permet de traduire un nom domaine en adresse IP. Autrement il fait correspondre  une adresse ip à chaque serveur de nom. Ce fichier contient des enregistrements de type 
