@@ -146,3 +146,44 @@ named.conf: Contient la configuration globale du service DNS du serveur de noms 
             };
     };
 
+
+
+# Maintenance
+
+Modifications du service DNS
+
+Pour modifier une configuration il faut se rendre dans le bon fichier et 'updater ' la ligne en question, en ajouter ou la supprimer.
+
+Après la modification il faut faire les commandes suivantes pour que le changement soit effectif.
+    named -g
+ou 
+    docker stop <nom du conteneur>
+    docker start <nom du conteneur>
+
+
+#Mise à jour
+Pour une mise à jour du serveur BIND9, il faut ajouter les lignes suivantes à son Dockerfile:
+    RUN apt-get update && apt-get upgrade -y
+  
+Troubleshooting
+D'une manière non exhaustives, voici les commandes qui permtennt de faire du debugging:
+*dig permet de faire une requête à un résolveur DNS afin de vérifier qu'il répond.
+
+*nmap permet de vérifier quels ports sont ouverts.
+
+*ipconfig permet de :
+
+    *Vérifier que le client dispose d’une adresse IP, d’un masque de sous-réseau et d’une passerelle par défaut valides pour le réseau auquel il est attaché et utilisé.
+    *Vérifier les serveurs DNS répertoriés dans la sortie et vérifier que les adresses IP répertoriées sont correctes.
+
+*ping permet de vérifier que le client peut contacter un serveur DNS en exécutant une commande ping sur le serveur DNS préféré par son adresse IP.
+
+*nslookup permet de vérifier si le serveur peut répondre aux clients DNS.
+
+*curl permet d'aller rechercher l'HTML d'un site en fonction de l'IP ou de son URL.
+
+*named-checkzone permet de vérifier que le fichier de zone est bien configuré. La commande renvoie OK si la configuration n'a rencontrée aucun problème.
+
+*named-checkzone [nom de zone] [nom du fichier de zone].
+
+Vérifier les logs dans les fichiers queries.log, config.log, global.log, et enfin securite.log.
