@@ -1,21 +1,21 @@
     options {
-        directory "/var/cache/bind";
+            directory "/var/cache/bind";
 
-        allow-query {
-                10.10.0.0/16;
-                127.0.0.1/32;
+            allow-query {
+                    10.10.0.0/16;
+                    127.0.0.1/32;
         };
 
-	allow-recursion { none; };
-        recursion no;
+	    allow-recursion { none; };
+            recursion no;
 
         // Configure the IPs to listen on here.
-        listen-on { any; };
-        listen-on-v6 { none; };
+            listen-on { any; };
+            listen-on-v6 { none; };
 
-        pid-file "/var/run/named/named.pid";
-        allow-transfer { none; };
-    };
+            pid-file "/var/run/named/named.pid";
+            allow-transfer { none; };
+        };
 
 
     zone "." IN {
