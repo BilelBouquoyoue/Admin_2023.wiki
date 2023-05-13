@@ -119,3 +119,24 @@ INSERT INTO Jeux VALUES (NULL, 'Mikado', "Le mikado est un jeu d'adresse, pratic
 INSERT INTO Jeux VALUES (NULL, 'Jeu des petits cheveaux', 'Le jeu des petits chevaux ou jeu de dada est un jeu de société qui consiste à déplacer plusieurs pions (dits petits chevaux) par joueur (entre 1 et 4 par joueurs en général), et à les emmener sur la partie réservée à leur couleur. Le premier joueur qui arrive sur la dernière case remporte la partie', 15);
 INSERT INTO Jeux VALUES (NULL, 'Virolon', 'Le virolon se joue grâce à un plateau rond et en légère cuve, une toupie et de six petites billes. Il y a douze trous sur le plateau, sur lesquels doivent s''arrêter les billes, éjectées du centre par le mouvement de la toupie.Un plateau de virolon. Chaque trou a une valeur indiquée, par exemple de 0 à 1 000 points.', 30);
 
+# Troubleshooting
+### Procédures et collecte d'information
+En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
+
+* Il faut faire une vérification dans les logs qui se trouve dans le répertoire  cd var/log/apache2 .
+
+On trouve dans ce répertoire les fichiers:
+
+* access.log
+
+* error.log
+
+* other_vhosts_access.log
+
+* Procédure de test 1 : Taper la commande:  docker exec -it web_interne /bin/bash pour se connecter sur le container du Web. Si résultat Error response from daemon: Container 01faaa3dc83895bcbc475d47c9f8a1fdcd086390d0f334deb4d5954d6bf61da2 is not running : Le problème vient du container qui n'est pas active, sinon, le problème ailleurs.
+
+Procédure de test 2 : Taper la commande: ping www.woodytoys.lab pour tester si on arrive à joindre la service. Si résultat la requête ping n’a pas pu trouver l’hôte www.woodytoys.lab, vérifiez le nom et essayez à nouveau. S'il s'affiche dans le terminal c'est qu'il n'arrive pas à trouver le nom du hôte; le problème vient des fichiers de configuration, sinon le problème ailleurs.
+
+# Erreurs fréquentes
+* Les fichiers de configuration des pages ne sont pas configurés correctement. => La page requise n'apparaît pas.
+* Oublier de préciser le dossier dans lequel sont situés les fichiers HTML ou PHP d'un site particulier => affiche la page par défaut qui n'est pas celle que souhaitez.
