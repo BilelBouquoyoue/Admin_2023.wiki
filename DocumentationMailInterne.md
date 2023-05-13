@@ -1,12 +1,16 @@
-## Arborescence des fichiers
+# Arborescence des fichiers
+
 mail/
-├── dovecot.conf
-├── Dockerfile
-└── main.cf
 
-## Maintenance
+    ├── dovecot.conf
 
-##Troubleshooting
+    ├── Dockerfile
+
+    └── main.cf
+
+# Maintenance
+
+#Troubleshooting
 * Mise à jour 
     apt-get update && upgrade
     apt-get install postfix
