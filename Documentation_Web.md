@@ -80,7 +80,8 @@ index.php
 			echo "<table><tr><th>ID</th><th>Nom</th><th>Description</th><th>Prix</th></tr>";
 
 			while($row = $result->fetch_assoc()) {
-				echo "<tr><td>" . $row["ID"]. "</td><td>" . $row["Nom"]. "</td><td> " . $row["Description"]. "</td><td> " . $row["Prix"].  " €</td></tr>";
+				echo "<tr><td>" . $row["ID"]. "</td><td>" . $row["Nom"]. "</td><td> " . $row["Description"]. "</td><td> " . $row["Prix"].  
+    " €</td></tr>";
 			}
 			echo "</table>";
 		} else {
@@ -89,8 +90,8 @@ index.php
 
 		$conn->close();
 		?>
-	</body>2222
-</html>
+	    </body>2222
+    </html>
 
 
 # Maintenance
