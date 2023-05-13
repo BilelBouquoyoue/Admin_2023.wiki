@@ -14,28 +14,10 @@ mkdir -p /var/log/named/  # Crée un répertoire pour stocker les journaux de Bi
 
 * Configuration du serveur
 1. Fichier de configuration
-    named.conf  # Définit les paramètres de fonctionnement du serveur DNS et les informations sur la zone:
+    * named.conf  # Définit les paramètres de fonctionnement du serveur DNS et les informations sur la zone:
+    * woodytoys.lab.zone # Zone qui traduit les noms de domaine en adresse ip
+    * woodytoys.lab.reverse.zone # Zone reverse traduit les ip en nom de domaine
 
-
-
-
-woodytoys.lab.reverse.zone # Zone reverse traduit les ip en nom de domaine
-
-
-$ORIGIN 2.10.10.in-addr.arpa.
-$TTL 86400
-@     IN     SOA    ns.woodytoys.lab.     hostmaster.woodytoys.lab. (
-                    2001062501 ; serial
-                    21600      ; refresh after 6 hours
-                    3600       ; retry after 1 hour
-                    604800     ; expire after 1 week
-                    86400 )    ; minimum TTL of 1 day
-
-      IN     NS     ns.woodytoys.lab.
-
-2     IN     PTR    ns.woodytoys.lab.
-3     IN     PTR    www.woodytoys.lab.
-4     IN     PTR    mail.woodytoys.lab.
 
 # Mise en place du service 
 * Dans le dossier ou se trouve le Dockerfile:
