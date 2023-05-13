@@ -21,7 +21,7 @@
     zone "." IN {
         type hint;
         file "/usr/share/dns/root.hints";
-};
+    };
 
 
     zone "localhost" IN {
@@ -29,14 +29,14 @@
         file "db.local";
         allow-update { none; };
         notify no;
-};
+     };
 
     zone "127.in-addr.arpa" IN {
         type master;
         file "db.127";
         allow-update { none; };
         notify no;
-};
+    };
 
 
     zone "woodytoys.lab" IN {
@@ -44,14 +44,14 @@
 	file "/etc/bind/woodytoys.lab.zone";
 	allow-update { none; };
 	notify no;
-};
+    };
 
     zone "2.10.10.in-addr.arpa" IN {
 	type master;
 	file "/etc/bind/woodytoys.lab.reverse.zone";
 	allow-update { none; };
 	notify no;
-};
+   };
 
 
     logging {
@@ -73,5 +73,5 @@
         category queries {
             "query";
         };
-};
+   };
 
