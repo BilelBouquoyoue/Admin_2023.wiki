@@ -3,7 +3,9 @@ Après analyse, le choix s'est porté sur BIND9 (Berkley Internet Name Daemon) c
 Plus d'information sur l'analyse DNS: (lien vers la page analyse dns)
 
 # Organisation des configurations
+
 * Arborescence SOA interne
+
 /
 ├── named.conf
 ├── woodytoys.lab.zone
@@ -11,6 +13,7 @@ Plus d'information sur l'analyse DNS: (lien vers la page analyse dns)
 └── Dockerfile  
 
 *  woodytoys.lab
+
 $ORIGIN woodytoys.lab.
 $TTL 86400
 @     IN     SOA    ns.woodytoys.lab.     hostmaster.woodytoys.lab. (
