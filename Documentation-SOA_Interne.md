@@ -38,7 +38,6 @@ $TTL 86400
 
       IN     MX     10      mail.woodytoys.lab.
 
-
 ns           IN     A       10.10.2.2
 www          IN     A       10.10.2.3
 mail         IN     A       10.10.2.4
