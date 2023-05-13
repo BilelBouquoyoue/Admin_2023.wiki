@@ -187,3 +187,19 @@ D'une manière non exhaustives, voici les commandes qui permtennt de faire du de
 * named-checkzone [nom de zone] [nom du fichier de zone].
 
 Vérifier les logs dans les fichiers queries.log, config.log, global.log, et enfin securite.log.
+
+# Erreurs fréquentes
+* Configurer le firewall pour permettre l'accès au port 53.
+Lorsque le firewall est malheureusement mal configuré, il pourrait bloquer le port 53 et donc son accès.
+* Des erreurs peuvent survenir lorsqu'un port est déjà utilisé par un container.
+* Une mauvaise configuration des fichiers de zone peuvent provoquer des erreurs. Cela fait souvent référence à des erreurs de syntaxe (l'oubli d'un ".").
+
+# Sources
+* (https://www.cloudflare.com/fr-fr/learning/dns/dns-records/)
+* (https://wiki.debian.org/Bind9)
+* (https://debian-facile.org/atelier:chantier:dns-bind9-sur-wheezy)
+* (https://qastack.fr/server/409190/how-to-properly-configure-bind-forward-zone-for-an-internal-dns-server)
+* (https://www.installerunserveur.com/configuration-bind9)
+* (https://www.anthedesign.fr/hebergement-web/zone-dns/)
+* (https://wiki.debian.org/fr/Bind9MasterSlave)
+* (http://www.linux-france.org/article/memo/dns.old/node5.html)
