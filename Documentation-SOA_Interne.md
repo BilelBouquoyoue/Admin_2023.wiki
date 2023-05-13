@@ -7,6 +7,7 @@ Plus d'information sur l'analyse DNS: (lien vers la page analyse dns)
 * Arborescence SOA interne
 
     /
+
      ├── named.conf
 
      ├── woodytoys.lab.zone
@@ -19,7 +20,6 @@ woodytoys.lab.zone
 
 
 $ORIGIN woodytoys.lab.
-
     $TTL 86400
 
     @     IN     SOA    ns.woodytoys.lab.     hostmaster.woodytoys.lab. (
