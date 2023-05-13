@@ -41,6 +41,7 @@ zone "." IN {
         file "/usr/share/dns/root.hints";
 };
 
+
 zone "localhost" IN {
         type master;
         file "db.local";
@@ -54,6 +55,7 @@ zone "127.in-addr.arpa" IN {
         allow-update { none; };
         notify no;
 };
+
 
 zone "woodytoys.lab" IN {
 	type master;
@@ -94,13 +96,26 @@ logging {
     woodytoys.lab.zone # Zone qui traduit les noms de domaine en adresse ip
 
 $ORIGIN woodytoys.lab.
+
+
 $TTL 86400
+
+
 @     IN     SOA    ns.woodytoys.lab.     hostmaster.woodytoys.lab. (
                     2001062501 ; serial
+
+
                     21600      ; refresh after 6 hours
+
+
                     3600       ; retry after 1 hour
+
+
                     604800     ; expire after 1 week
+
+
                     86400 )    ; minimum TTL of 1 day
+
 
       IN     NS     ns.woodytoys.lab.
 
