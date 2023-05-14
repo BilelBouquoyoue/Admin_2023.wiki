@@ -1,5 +1,5 @@
 # Organisation des configurations
-## Arborescence SOA externe
+
 Il est le même que celui du soa interne à la différence que les noms changent; cependant il y a quelques changements dans les fichiers.  
 
 
