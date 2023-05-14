@@ -1,5 +1,5 @@
 # Schéma Infrastructure
-![image](https://github.com/BilelBouquoyoue/Admin_2023/assets/56070747/b68f50b9-b550-4655-badb-1c9a567e2860)
+![image](https://github.com/BilelBouquoyoue/Admin_2023/assets/56070747/b42bd25d-38ca-417e-84e0-97c429c84c55)
 
 Le schéma représente les différentes zones de notre infrastructure. 
 Il y'a :
