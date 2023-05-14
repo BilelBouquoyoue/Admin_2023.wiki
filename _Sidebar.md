@@ -8,7 +8,8 @@
 # DNS
 * Analyse
 * [Configuration](https://github.com/BilelBouquoyoue/Admin_2023/wiki/ConfigurationDnsInterne)
-* [Documentation](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationSoaInterne)
+* [Documentation soa interne](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationSoaInterne)
+* [Documentation soa publique](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationSoaPublic)
 * Sécurité
 
 # Web
