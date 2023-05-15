@@ -28,7 +28,7 @@ Pour que les modifications soient prises en compte dans le projet, veuillez rela
 
 * Pour voir les logs de dovecot : docker exec mail cat /var/log/dovecot.log
 
-#Troubleshooting
+# Troubleshooting
 * Mise à jour 
     apt-get update && upgrade
     apt-get install postfix
