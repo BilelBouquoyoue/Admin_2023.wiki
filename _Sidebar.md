@@ -10,7 +10,7 @@
 * [Configuration](https://github.com/BilelBouquoyoue/Admin_2023/wiki/ConfigurationDnsInterne)
 * [Documentation soa interne](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationSoaInterne)
 * [Documentation soa publique](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationSoaPublic)
-* Sécurité
+* [Sécurité](https://github.com/BilelBouquoyoue/Admin_2023/wiki/AnalyseDns)
 
 # Web
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Analyse-web)
