@@ -18,7 +18,7 @@ Pour notre projet nous mettrons en place le DNSSEC vu le peu de temps pour impl�
 
 # Solutions existantes
 
-Différents fournisseurs DNSSEC offrent leurs services notamment, Cloudflare DNS ou Google Public DNS
+Différents fournisseurs DNSSEC offrent leurs services notamment, Cloudflare DNS, Google Public DNS, DNS Made Easy, Amazon Route 53, Power
 
 
 Fournisseur | Cloudflare | DNS Made Easy | Amazon Route 53 | PowerDNS | Google Cloud DNS
