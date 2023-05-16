@@ -177,10 +177,10 @@ www-m1-5-ephec-ti-be.conf
 
 ### Mise à jour d'Apache2
 1. Déplacer vous dans le dossier /etc/apache2/ et modifier le fichier apache2.conf
-cd /etc/apache2.conf
-nano apaache2.conf
+cd /etc/apache2/
+vi apaache2.conf
 2. Mettre à jour le conteneur et redémarrer le service apache2
-sudo apt update && apt upgrade
+apt-get update && apt-get upgrade
 service apache2 restart
 
 ### Mettre en place une base de donnée et l'insertion
@@ -214,9 +214,9 @@ On trouve dans ce répertoire les fichiers:
 
 * other_vhosts_access.log
 
-* Procédure de test 1 : Taper la commande:  docker exec -it web_interne /bin/bash pour se connecter sur le container du Web. Si résultat Error response from daemon: Container 01faaa3dc83895bcbc475d47c9f8a1fdcd086390d0f334deb4d5954d6bf61da2 is not running : Le problème vient du container qui n'est pas active, sinon, le problème ailleurs.
+Procédure de test 1 : Taper la commande:  docker exec -it web_public /bin/bash pour se connecter sur le container du Web. Si résultat Error response from daemon: Container 01faaa3dc83895bcbc475d47c9f8a1fdcd086390d0f334deb4d5954d6bf61da2 is not running : Le problème vient du container qui n'est pas actif, sinon, le problème ailleurs.
 
-Procédure de test 2 : Taper la commande: ping www.woodytoys.lab pour tester si on arrive à joindre la service. Si résultat la requête ping n’a pas pu trouver l’hôte www.woodytoys.lab, vérifiez le nom et essayez à nouveau. S'il s'affiche dans le terminal c'est qu'il n'arrive pas à trouver le nom du hôte; le problème vient des fichiers de configuration, sinon le problème ailleurs.
+Procédure de test 2 : Taper la commande: ping www.m1-5.ephec-ti.be pour tester si on arrive à joindre le service et le faire aussi avec le deuxième nom. Si le résultat de la requête ping n’a pas pu trouver l’hôte www.m1-5.ephec-ti.be, vérifiez le nom et essayez à nouveau. S'il s'affiche dans le terminal c'est qu'il n'arrive pas à trouver le nom du hôte; le problème vient des fichiers de configuration, sinon le problème est ailleurs.
 
 # Erreurs fréquentes
 * Les fichiers de configuration des pages ne sont pas configurés correctement. => La page requise n'apparaît pas.
