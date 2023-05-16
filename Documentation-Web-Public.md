@@ -16,40 +16,40 @@ dmz/web/
 
 apache2.conf 
 
-`Include sites-enabled/www-m1-5-ephec-ti-be.conf`
-`Include sites-enabled/b2b-m1-5-ephec-ti-be.conf`
+    Include sites-enabled/www-m1-5-ephec-ti-be.conf
+    Include sites-enabled/b2b-m1-5-ephec-ti-be.conf
 
-`ServerName m1-5.ephec-ti.be`
+    ServerName m1-5.ephec-ti.be
 
 b2b-m1-5-ephec-ti-be.conf
 
-`<VirtualHost *:80>`
-        `ServerAdmin webmaster@m1-5.ephec-ti.be`
-        `ServerName b2b.m1-5.ephec-ti.be`
-        `DocumentRoot /var/www/html/b2b/`
-        `DirectoryIndex b2b.php`
+    <VirtualHost *:80>
+        ServerAdmin webmaster@m1-5.ephec-ti.be
+        ServerName b2b.m1-5.ephec-ti.be
+        DocumentRoot /var/www/html/b2b/
+        DirectoryIndex b2b.php
 
-        `Redirect permanent / https://b2b.m1-5.ephec-ti.be/`
+        Redirect permanent / https://b2b.m1-5.ephec-ti.be/
 
-        `ErrorLog ${APACHE_LOG_DIR}/error.log`
-        `CustomLog ${APACHE_LOG_DIR}/access.log combined`
-`</VirtualHost>`
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+    </VirtualHost>
 
-`<VirtualHost *:443>`
-        `ServerAdmin webmaster@m1-5.ephec-ti.be`
-        `ServerName b2b.m1-5.ephec-ti.be`
-        `DocumentRoot /var/www/html/b2b/`
-        `DirectoryIndex b2b.php`
+    <VirtualHost *:443>
+        ServerAdmin webmaster@m1-5.ephec-ti.be
+        ServerName b2b.m1-5.ephec-ti.be
+        DocumentRoot /var/www/html/b2b/
+        DirectoryIndex b2b.php
 
-        `SSLEngine on`
-        `SSLCertificateFile "/etc/pki/b2b_cert/certificate.crt"`
-        `SSLCertificateKeyFile "/etc/pki/b2b-m1-5-ephec-ti-be.key"`
-        `SSLCertificateChainFile /etc/pki/b2b_cert/ca_bundle.crt`
-        `SSLCipherSuite HIGH:!aNULL:!MD5`
+        SSLEngine on
+        SSLCertificateFile "/etc/pki/b2b_cert/certificate.crt"
+        SSLCertificateKeyFile "/etc/pki/b2b-m1-5-ephec-ti-be.key"
+        SSLCertificateChainFile /etc/pki/b2b_cert/ca_bundle.crt
+        SSLCipherSuite HIGH:!aNULL:!MD5
 
-        `ErrorLog ${APACHE_LOG_DIR}/error.log`
-        `CustomLog ${APACHE_LOG_DIR}/access.log combined`
-`</VirtualHost>`
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+    </VirtualHost>
 
 index.php
 
