@@ -17,8 +17,8 @@ Pour lutter contre cela il faut que le serveur soit doter:
 Pour notre projet nous mettrons en place le DNSSEC vu le peu de temps pour implémentr les autres aspects.
 
 # Solutions existantes
-
-Différents fournisseurs DNSSEC offrent leurs services notamment, Cloudflare DNS, Google Public DNS, DNS Made Easy, Amazon Route 53, Power
+L'une des solutions est l'achat d'un pare-feu. Le choix sera en fonction des besoins de l'entreprise. Dans le cas d'espèce on mettra l'accent sur le DNSSEC.
+Différents fournisseurs DNSSEC offrent leurs services notamment, Cloudflare DNS, Google Public DNS, DNS Made Easy, Amazon Route 53, PowerDNS, Google Cloud DNS. Le tableau comparatif suivant réalisé montre les forces et faiblesses de chaque fournisseur. Il est à noter qu'il n'y a pas à proprement dire des avantages et ou  des faiblesses car le choix de chacun d'eux correspond à un besoin spécifique.
 
 
 Fournisseur | Cloudflare | DNS Made Easy | Amazon Route 53 | PowerDNS | Google Cloud DNS
@@ -31,4 +31,7 @@ Configuration facile | Oui | Oui | Oui | Non | Oui
 Fonctionnalités avancées | Oui | Oui | Oui | Oui | Oui
 Support technique | Oui | Oui | Oui | Communauté | Oui
 Coût | Gratuit/payant | Payant | Payant | Gratuit/payant | Payant
+
+Pour la réalisation de ce travail le choix se porte sur le DNSSEC classique que nous avons mis en œuvre nous même.
+ 
 
