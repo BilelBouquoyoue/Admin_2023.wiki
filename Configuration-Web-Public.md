@@ -1,5 +1,3 @@
-# Configuration du service interne Web
-
 ## Etat du fonctionnement
 * Configuration DNS
 * Installation d'Apache2 et des modules nécessaires
