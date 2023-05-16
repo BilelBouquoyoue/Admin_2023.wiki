@@ -14,7 +14,7 @@ dmz/web/
      └── www-m1-5-ephec-ti-be.conf
 
 
-apache2.conf 
+apache2.conf (directives ajoutées à la fin du fichier par défaut)
 
     Include sites-enabled/www-m1-5-ephec-ti-be.conf
     Include sites-enabled/b2b-m1-5-ephec-ti-be.conf
