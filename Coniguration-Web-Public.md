@@ -11,21 +11,24 @@
 Dans le fichier m1-5.ephec-ti.be.zone, ajouter la ligne suivante: 
     www          IN     A       45.76.43.233
 
-* Installation d'Apache2 + modules
+## Installation d'Apache2 + modules
 Dans le Dockerfile, installer les modules suivants:
 
     RUN apt-get update && apt-get upgrade -y
     RUN apt-get install apache2 php php-cli php-mysql libapache2-mod-php -y
 
-Pour la db, se connecter à mysql et exécuter les lignes suivantes:[init.sql](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Fichier-sql)
-
-* Code PHP et HTML dans le dossier /var/www/
+## Configuration des sites www et b2b
 Dans mon Dockerfile du dossier web j'exécute les commandes suivantes pour copier les fichiers au bon emplacement.
 
-    COPY ./index.php /var/www/html/
-    COPY ./www-woodytoys-lab.conf /etc/apache2/sites-available/
-    COPY ./apache2.conf /etc/apache2/
-Le fichier [index.php](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Index.php) est copié dans /var/www/html 
+    COPY ./index.html /var/www/html/www/
+    COPY ./b2b.php /var/www/html/b2b/
+    COPY ./www-m1-5-ephec-ti-be.conf /etc/apache2/sites-available/
+    COPY ./b2b-m1-5-ephec-ti-be.conf /etc/apache2/sites-available/
+
+## Configuration d'apache
+Dans mon Dockerfile, ajouter la ligne:
+
+   COPY ./apache2.conf /etc/apache2/
 
 ## Sources:
 (https://www.cloudways.com/blog/connect-mysql-with-php/#databaseconnection)
