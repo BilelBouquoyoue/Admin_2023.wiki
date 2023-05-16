@@ -18,7 +18,7 @@
 * [Configuration web public](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Configuration-Web-Public)
 * [Documentation web interne](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Documentation-Web-Interne)
 * [Documentation web public](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Documentation-Web-Public)
-* [Sécurité](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Securite-Web)
+* [Sécurité](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Sécurité-web)
 
 # Mail 
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Mail)
