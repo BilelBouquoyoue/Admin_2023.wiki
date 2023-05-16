@@ -7,7 +7,7 @@ Après la mise en place d'un serveur DNS il est très capital de penser à sa s�
 * Attaques par déni de service (DDoS): Les serveurs DNS peuvent être l'objet de ce type  d'attaque.  Il consiste à submerger le serveur de requêtes, rendant ainsi le service indisponible. 
 Pour lutter contre cela il faut que le serveur soit doter:   
 
-        *  d'un pare-feu: il surveille et filtre le trafic afin d'éliminer les paquets suspects ou malveillants.
+        * d'un pare-feu: il surveille et filtre le trafic afin d'éliminer les paquets suspects ou malveillants.
         * la mise à jour régulière des logiciels
         * la limitation de la bande passante afin que ce dernier stoppe le service si le trafic est excessif 
         * la journalisation afin de garantir la traçabilité en cas d'attaque.
