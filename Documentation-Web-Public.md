@@ -143,6 +143,36 @@ index.html
     </body>
     </html>
 
+www-m1-5-ephec-ti-be.conf
+
+    <VirtualHost *:80>
+        ServerAdmin webmaster@m1-5.ephec-ti.be
+        ServerName www.m1-5.ephec-ti.be
+        DocumentRoot /var/www/html/www/
+        DirectoryIndex index.html
+
+        Redirect permanent / https://www.m1-5.ephec-ti.be/
+
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+    </VirtualHost>
+
+    <VirtualHost *:443>
+        ServerAdmin webmaster@m1-5.ephec-ti.be
+        ServerName www.m1-5.ephec-ti.be
+        DocumentRoot /var/www/html/www/
+        DirectoryIndex index.html
+
+        SSLEngine on
+        SSLCertificateFile "/etc/pki/www_cert/certificate.crt"
+        SSLCertificateKeyFile "/etc/pki/www-m1-5-ephec-ti-be.key"
+        SSLCertificateChainFile /etc/pki/www_cert/ca_bundle.crt
+        SSLCipherSuite HIGH:!aNULL:!MD5
+
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+    </VirtualHost>
+
 # Maintenance
 
 ### Mise à jour d'Apache2
