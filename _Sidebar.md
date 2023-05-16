@@ -15,10 +15,10 @@
 # Web
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Analyse-web)
 * [Configuration web interne](https://github.com/BilelBouquoyoue/Admin_2023/wiki/ConfigurationWebInterne)
-* [Configuration web public](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Coniguration-Web-Public)
+* [Configuration web public](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Configuration-Web-Public)
 * [Documentation web interne](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Documentation-Web-Interne)
 * [Documentation web public](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Documentation-Web-Public)
-* Sécurité
+* [Sécurité](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Securite-Web)
 
 # Mail 
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Mail)
