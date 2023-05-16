@@ -25,11 +25,15 @@ Dans mon Dockerfile du dossier web j'exécute les commandes suivantes pour copie
     COPY ./www-m1-5-ephec-ti-be.conf /etc/apache2/sites-available/
     COPY ./b2b-m1-5-ephec-ti-be.conf /etc/apache2/sites-available/
 
+Indiquer à apache quels sites sont à utiliser
+
+    RUN a2ensite www-m1-5-ephec-ti-be.conf && a2ensite b2b-m1-5-ephec-ti-be.conf
+
+Afin de pouvoir accéder aux sites en https sur le port 443, activer ssl
+
+    RUN a2enmod ssl
+
 ## Configuration d'apache
 Dans mon Dockerfile, ajouter la ligne:
 
    COPY ./apache2.conf /etc/apache2/
-
-## Sources:
-(https://www.cloudways.com/blog/connect-mysql-with-php/#databaseconnection)
-(https://doc.ubuntu-fr.org/apache2)
