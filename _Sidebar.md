@@ -14,7 +14,8 @@
 
 # Web
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Analyse-web)
-* [Configuration](https://github.com/BilelBouquoyoue/Admin_2023/wiki/ConfigurationWebInterne)
+* [Configuration interne](https://github.com/BilelBouquoyoue/Admin_2023/wiki/ConfigurationWebInterne)
+* [Configuration externe](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Coniguration-Web-Public)
 * [Documentation web interne](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Documentation-Web-Interne)
 * [Documentation web publique](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Documentation-Web-Public)
 * Sécurité
