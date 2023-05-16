@@ -51,7 +51,7 @@ b2b-m1-5-ephec-ti-be.conf
         CustomLog ${APACHE_LOG_DIR}/access.log combined
     </VirtualHost>
 
-index.php
+b2b.php
 
    <!DOCTYPE html>
 	<html>
@@ -81,10 +81,12 @@ index.php
 		$result = $conn->query($sql);
 
 		if ($result->num_rows > 0) {
-			echo "<table><tr><th>ID</th><th>Nom</th><th>Description</th><th>Prix</th></tr>";
+			echo "<table><tr><th>ID</th><th>Nom</th><th>Description</th> 
+   <th>Prix</th></tr>";
 
 			while($row = $result->fetch_assoc()) {
-				echo "<tr><td>" . $row["ID"]. "</td><td>" . $row["Nom"]. "</td><td> " . $row["Description"]. "</td><td> " . $row["Prix"].  
+				echo "<tr><td>" . $row["ID"]. "</td><td>" . 
+    $row["Nom"]. "</td><td> " . $row["Description"]. "</td><td> " . $row["Prix"].  
     " €</td></tr>";
 			}
 			echo "</table>";
@@ -96,6 +98,36 @@ index.php
 		?>
 	    </body>
     </html>
+
+Dockerfile
+
+    FROM ubuntu:22.04
+
+    ARG DEBIAN_FRONTEND=noninteractive
+
+    RUN apt-get update && apt-get upgrade -y
+    RUN apt-get install tzdata net-tools iproute2 iputils-ping dnsutils curl vim -y
+    ENV TZ="Europe/Brussels"
+
+    RUN apt-get install apache2 php php-cli php-mysql libapache2-mod-php -y
+
+    COPY ./index.html /var/www/html/www/
+    COPY ./b2b.php /var/www/html/b2b/
+    COPY ./www-m1-5-ephec-ti-be.conf /etc/apache2/sites-available/
+    COPY ./b2b-m1-5-ephec-ti-be.conf /etc/apache2/sites-available/
+
+    COPY ./apache2.conf /etc/apache2/
+
+    COPY ./www_cert/ /etc/pki/www_cert/
+    COPY ./b2b_cert/ /etc/pki/b2b_cert/
+    COPY ./www-m1-5-ephec-ti-be.key /etc/pki/
+    COPY ./b2b-m1-5-ephec-ti-be.key /etc/pki/
+
+    RUN a2enmod ssl
+    RUN a2ensite www-m1-5-ephec-ti-be.conf && a2ensite b2b-m1-5-ephec-ti-be.conf
+
+    CMD [ "apache2ctl", "-D", "FOREGROUND" ]
+
 # Maintenance
 
 ### Mise à jour d'Apache2
