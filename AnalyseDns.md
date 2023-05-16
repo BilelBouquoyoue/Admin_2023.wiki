@@ -14,4 +14,4 @@ Pour lutter contre cela il faut que le serveur soit doter:
 
 * Cache poisoning: C'est une attaque qui falsifie les enregistrements DNS afin de rediriger les utilisateurs vers des sites malveillants. Pour lutter contre cette attaque il faut la mise en place du DNSSEC (Domain Name System Security Extensions) afin de garantir l'intégrité des enregistrements et la validation de réponse
 
-
+Pour notre projet nous mettrons en place le DNSSEC vu le temps que nous avons.
