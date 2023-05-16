@@ -9,6 +9,7 @@
 
 ## Configuration DNS
 Dans le fichier m1-5.ephec-ti.be.zone, ajouter les lignes suivantes pour traduire les machines "www" et "b2b" par l'ip indiquée: 
+
     www          IN     A       45.76.43.233
     b2b          IN     A       45.76.43.233
 
