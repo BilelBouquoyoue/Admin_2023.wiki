@@ -22,12 +22,12 @@ Consiste à utiliser les identifiants d'un utilisateur d'un site web (nom d'util
 L'une des causes de ces vols d'identifiants peut se faire à cause du phishing, c'est à dire qu'un site malveillant a imité le formulaire de connexion du vrai site web pour faire croire à l'utilisateur qu'il s'y est connecté.
 
 # Sources
-* [(1)](https://owasp.org/www-community/attacks/Credential_stuffing) Credential stuffing
+* [(1)](https://owasp.org/www-community/attacks/Credential_stuffing) 
 
 https://www.codeur.com/blog/securiser-serveur/   consulté le 22/05/2023
 
-[a](https://www.ssh.com/academy/ssh)  consulté le 22/05/2023
+https://www.ssh.com/academy/ssh  consulté le 22/05/2023
 
-(https://lean.fr/securiser-votre-serveur-web-en-10-etapes-42481.html) consulté le 22/05/2023
+https://lean.fr/securiser-votre-serveur-web-en-10-etapes-42481.html consulté le 22/05/2023
 
-(https://www.weoneit.net/blog/solutions-informatiques/securiser-un-serveur-web-des-menaces-malintentionnees/)
+https://www.weoneit.net/blog/solutions-informatiques/securiser-un-serveur-web-des-menaces-malintentionnees/ consulté le 22/05/2023
