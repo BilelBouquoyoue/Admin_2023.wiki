@@ -16,7 +16,7 @@ Il agit comme un protocole de communication pour sécuriser les communications e
 Par défaut le port d’écoute du ssh (Secure Shell) est le 22. L’idéal est de le changer pour éviter au moins les bruteforces automatiques Le ssh est un protocole de communication qui permet le chiffrement des données symétrique et asymetrique. Il est recommandé d’utiliser le chiffrement asymétrique [a]
 
 
-## Credential stuffing
+* Credential stuffing
 Consiste à utiliser les identifiants d'un utilisateur d'un site web (nom d'utilisateur/email + mot de passe) de manière automatisée, afin de récupérer des informations sensibles appartenant à celui-ci, comme par exemple des informations bancaires. C'est une attaque qui peut être redoutable pour les utilisateurs utilisant toujours les mêmes identifiants sur tous les sites web.
 
 L'une des causes de ces vols d'identifiants peut se faire à cause du phishing, c'est à dire qu'un site malveillant a imité le formulaire de connexion du vrai site web pour faire croire à l'utilisateur qu'il s'y est connecté.
