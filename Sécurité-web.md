@@ -21,7 +21,7 @@ Exploitation de vulnérabilités connues : si un serveur Web ou une application
 * Man-in-the-middle (MITM) : lors d'une attaque MITM, un attaquant s'interpose entre un serveur Web et un utilisateur légitime, interceptant et manipulant les communications entre les deux parties.
 
 
-##Solutions
+## Solutions
 
 La sécurisation du serveur est plus que vital car elle contient des informations très sensibles comme les fichiers de configurations et autres. Avec l’augmentation du télé travail les risquent s’accroissent d’où la nécessité d’investir dans la sécurité. Les principaux aspects à mettre en œuvre pour la  sécurité sont :
 
@@ -44,7 +44,7 @@ Consiste à utiliser les identifiants d'un utilisateur d'un site web (nom d'util
 * La mise en place de la séparation des différentes zones (interne et public) associé à une politique de pare feu 
 
 # Sources
-* [(1)](https://owasp.org/www-community/attacks/Credential_stuffing) 
+https://owasp.org/www-community/attacks/Credential_stuffing consulté le 17/05/2022 
 
 https://www.codeur.com/blog/securiser-serveur/   consulté le 22/05/2023
 
