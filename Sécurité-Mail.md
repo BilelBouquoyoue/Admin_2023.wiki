@@ -23,17 +23,19 @@ Heureusement qu'il existe des solutions pour contrer les menaces citées plus ha
       * Analyse heuristique
       * Les mécanismes SPF, DKIM et DMARC
 
-Pour l'implémentation de notre travail nous avons choisi Amavis. 
-Amavis va servir de glue pour passer les messages entrants à des filtres comme Clamav et Spamassassin.
+Pour l'implémentation de notre travail nous avons choisi Amavis. Pourquoi avoir opté pour Avamis?
+ 
+* Amavis va servir de glue pour passer les messages entrants à des filtres comme Clamav et Spamassassin.
 Le module smtpd va se connecter à Amavis par une connexion TCP sur le port 10024 par défaut. Lorsqu'un message entrera sur smtpd, ce dernier le transmettra au service amavisd.
 
 Celui-ci va filtrer le message en le passant à Clamav (et à Spamassassin s'il est en état de fonctionner).
 
 Amavis va alors retransmettre un message à smtpd toujours par une connexion TCP, sur le port 10025 par défaut.
 
-Pourquoi avoir opté pour Avamis? Il est:
-*  open source et  gratuit  
-* la gestion des spams et le blocage des virus: Vu la simplicité à sa mise en place et le temps qui nos reste il est plus que suffisant. Il assure les deux fonctions essentielles dont nous avons besoin; à savoir le blocage des virus 
+
+*  Open source: Comme toutes les licences open source, il offre généralement une plus grande liberté d'utilisation et de distribution par rapport aux licences propriétaires, il est gratuites ou disponibles à un coût beaucoup plus bas que les alternatives commerciales
+
+* la gestion des spams et le blocage des virus: Vu la simplicité à sa mise en place et le temps qui reste il est suffisant. Il assure les deux fonctions essentielles dont nous avons besoin; à savoir le blocage des virus et éviter les spams
 
 # Sources
 Cours d'administration et système réseau II (EPHEC). Consulté le 15/05/2023
