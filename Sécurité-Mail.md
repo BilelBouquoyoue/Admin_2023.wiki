@@ -1,3 +1,32 @@
+# Biens à protéger
+## Ports du serveur
+Le serveur mail doit pouvoir limiter l'ouverture des ports uniquement sur ceux nécessaires à l'envoi et à la réception pour réduire la surface d'attaque (hardening).
+Il s'agit de la première étape à mettre en oeuvre afin de sécuriser le service.
+
+## Disponibilité
+Dès lors qu'un serveur mail existe sur internet, il sera forcément victime d'attaques DOS, ou du moins soumis à un grand nombre de tentatives de connexion.
+Ces connexions risquent de ralentir le serveur et de polluer les logs, agrandissant la taille de ceux-ci.
+
+## Confidentialité
+Seuls les utilisateurs ayant un compte pourront se connecter, une authentification sera obligatoire.
+Pour cela, une méthode de login sera sélectionnée et un protocole d'authentification sera mis en place sur notre MSA.
+Il faut s'assurer que les données des mails soient sécurisées ainsi que les mots de passe. Ceux-ci devront être chiffrés pour éviter d'être interceptés.
+
+## Integrité
+Un mail doit pouvoir être vérifiable par son destinataire, il faut garantir qu'il provient bien de nous avec une signature de notre serveur.
+
+## Propreté du courriel
+Le serveur mail doit pouvoir accepter du courrier venant de l'extérieur mais celui-ci doit être garanti sans virus et sans spam afin de conserver une boite de réception saine.
+Bien qu'il soit évident que les virus sont à interdire, les spams sont tout aussi gênants dans le cadre d'une entreprise car ils entravent le temps de travail d'un employé et prennent de la place, diminuant ainsi la productivité.
+
+## Le serveur ne doit pas servir de relai ouvert
+Seuls les mails provenant du domaine interne sont autorisés à quitter le serveur (@l2-2.ephec-ti.be ou @mail.l2-2.ephec-ti.be).
+Les redirections de mail sont interdites.
+
+## Usurpation d'identité
+Il faut empêcher l'utilisation de notre nom de domaine par des serveurs tiers pour envoyer des mails.
+
+
 # Menaces
 On pourrait classer les menaces en 3 catégories; à savoir l'accessibilité aux données, l'intégrité et la confidentialité.
 
