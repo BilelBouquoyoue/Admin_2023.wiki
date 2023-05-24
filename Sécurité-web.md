@@ -10,8 +10,7 @@ La vulnérabilité du serveur et des applications qui tournent dessus peuvent en
 
 * Cross-Site Request Forgery (CSRF) : CSRF est une attaque dans laquelle un attaquant profite des autorisations accordées au navigateur d'un utilisateur sur un site Web pour forcer un utilisateur légitime à effectuer une action inattendue sur ce site Web.
 
-
-Vol ou divulgation d'informations sensibles : des informations sensibles telles que les identifiants de connexion, les données clients ou les données confidentielles peuvent être volées ou divulguées si les mesures de sécurité appropriées ne sont pas prises.
+* Vol ou divulgation d'informations sensibles : des informations sensibles telles que les identifiants de connexion, les données clients ou les données confidentielles peuvent être volées ou divulguées si les mesures de sécurité appropriées ne sont pas prises.
 
 * Brute force et attaques par force brute : Une attaque par force brute consiste à essayer différentes combinaisons de mots de passe ou de clés d'authentification jusqu'à ce que la bonne combinaison soit trouvée. Cela peut être utilisé pour compromettre des comptes d'utilisateurs ou accéder à des ressources protégées.
 Exploitation de vulnérabilités connues : si un serveur Web ou une application hébergée présente des vulnérabilités connues et qu'un correctif ou une mise à jour de sécurité est disponible, un attaquant peut exploiter ces vulnérabilités pour accéder au serveur.
@@ -41,7 +40,7 @@ Par défaut le port d’écoute du ssh (Secure Shell) est le 22. L’idéal est 
 * Credential stuffing
 Consiste à utiliser les identifiants d'un utilisateur d'un site web (nom d'utilisateur/email + mot de passe) de manière automatisée, afin de récupérer des informations sensibles appartenant à celui-ci, comme par exemple des informations bancaires. C'est une attaque qui peut être redoutable pour les utilisateurs utilisant toujours les mêmes identifiants sur tous les sites web.
 
-* La mise en place de la séparation des différentes zones (interne et public) associé à une politique de pare feu 
+* La mise en place de la séparation des différentes zones (interne et public) associé à une politique de pare feu, d'access list et surtout la mise à jour quotidienne des serveurs et des applications
 
 # Sources
 https://owasp.org/www-community/attacks/Credential_stuffing consulté le 17/05/2022 
