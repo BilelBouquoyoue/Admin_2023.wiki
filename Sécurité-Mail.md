@@ -38,6 +38,8 @@ Tout comme le serveur web et le dns, il est constamment exposé sur internet. Il
 
 * Attaques par hameçonnage (spear-phishing) : Les attaques par hameçonnage ciblées utilisent des informations spécifiques sur une personne ou une organisation pour les tromper et les inciter à révéler des informations confidentielles. Les serveurs de messagerie peuvent être utilisés pour distribuer des courriers d'hameçonnage ciblés.
 
+* Attaques Brute Force ou DOS: forte probabilité avec risques élevés/très élevés selon le contenu des mails du compte de l'entreprise.
+
 # Solutions
 
 Heureusement qu'il existe des solutions pour contrer les menaces citées plus hauts. On peut en citer:
