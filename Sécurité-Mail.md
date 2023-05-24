@@ -16,11 +16,16 @@ Heureusement qu'il existe des solutions pour contrer les menaces citées plus ha
 * Le chiffrement: Il existe le chiffrement entre chaque  serveur et celui de bout en bout qui est recommandé (PGP ou et S/MIME).  Ce chiffrement fait référence aux données afin de garantir  leurs intégrités. Au delà de l'intégrité il est important  que la personne qui envoie le mail soit effectivement l'auteur d'où la nécessité du chiffrement TLS (Transport Layer Security) pour s'assurer de l'authentification du destinateur.
 
 * Les filtres anti-spam
+
       * Les white-lists
+
       * Les black-lists
       * Les filtre bayésiens
+
       * Les filtres basés sur les checksums
+
       * Analyse heuristique
+
       * Les mécanismes SPF, DKIM et DMARC
 
 Pour l'implémentation de notre travail nous avons choisi Amavis. Pourquoi avoir opté pour Avamis?
