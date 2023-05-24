@@ -11,9 +11,9 @@ Tout comme le serveur web et le dns, il est constamment exposé sur internet. Il
 
 # Solutions
 
-Face aux différentes menaces il y a des solutions à savoir:
+Heureusement qu'il existe des solutions pour contrer les menaces citées plus hauts. On peut en citer:
 
-* Le chiffrement: Il existe le chiffrement entre serveur et celui de bout en bout qui est recommandé (PGP ou et S/MIME).  Ce chiffrement fait référence aux données afin de s'assurer de leurs intégrités. Au delà de l'intégrité il est important  de s'assurer que la personne qui envoie le mail en est effectivement l'auteur d'où la nécessité du chiffrement TLS (Transport Layer Security) pour s'assurer de l'authentification du destinateur.
+* Le chiffrement: Il existe le chiffrement entre chaque  serveur et celui de bout en bout qui est recommandé (PGP ou et S/MIME).  Ce chiffrement fait référence aux données afin de garantir  leurs intégrités. Au delà de l'intégrité il est important  que la personne qui envoie le mail soit effectivement l'auteur d'où la nécessité du chiffrement TLS (Transport Layer Security) pour s'assurer de l'authentification du destinateur.
 
 * Les filtres anti-spam
       * Les white-lists
@@ -23,6 +23,19 @@ Face aux différentes menaces il y a des solutions à savoir:
       * Analyse heuristique
       * Les mécanismes SPF, DKIM et DMARC
 
+Pour l'implémentation de notre travail nous avons choisi Amavis. 
+Amavis va servir de glue pour passer les messages entrants à des filtres comme Clamav et Spamassassin.
+Le module smtpd va se connecter à Amavis par une connexion TCP sur le port 10024 par défaut. Lorsqu'un message entrera sur smtpd, ce dernier le transmettra au service amavisd.
+
+Celui-ci va filtrer le message en le passant à Clamav (et à Spamassassin s'il est en état de fonctionner).
+
+Amavis va alors retransmettre un message à smtpd toujours par une connexion TCP, sur le port 10025 par défaut.
+
+Pourquoi avoir opté pour Avamis? Il est:
+*  open source et  gratuit  
+* la gestion des spams et le blocage des virus: Vu la simplicité à sa mise en place et le temps qui nos reste il est plus que suffisant. Il assure les deux fonctions essentielles dont nous avons besoin; à savoir le blocage des virus 
+
 # Sources
 Cours d'administration et système réseau II (EPHEC). Consulté le 15/05/2023
+
 https://irp.nain-t.net/doku.php/200messagerie:020postfix2:060_amavis. Consulté le 19/09/2023
