@@ -7,15 +7,12 @@
 
 # DNS
 * Analyse
-* [Configuration](https://github.com/BilelBouquoyoue/Admin_2023/wiki/ConfigurationDnsInterne)
 * [Documentation soa interne](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationSoaInterne)
 * [Documentation soa publique](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationSoaPublic)
 * [Sécurité](https://github.com/BilelBouquoyoue/Admin_2023/wiki/AnalyseDns)
 
 # Web
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Analyse-web)
-* [Configuration web interne](https://github.com/BilelBouquoyoue/Admin_2023/wiki/ConfigurationWebInterne)
-* [Configuration web public](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Configuration-Web-Public)
 * [Documentation web interne](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Documentation-Web-Interne)
 * [Documentation web public](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Documentation-Web-Public)
 * [Sécurité](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Sécurité-web)
