@@ -1,27 +1,23 @@
 # Biens à protéger
 ## Ports du serveur
-Le serveur mail doit pouvoir limiter l'ouverture des ports uniquement sur ceux nécessaires à l'envoi et à la réception pour réduire la surface d'attaque (hardening).
-Il s'agit de la première étape à mettre en oeuvre afin de sécuriser le service.
+Pour renforcer la sécurité du service, il est essentiel que le serveur de messagerie limite l'ouverture des ports aux seuls ports nécessaires à l'envoi et à la réception des e-mails. Cette mesure vise à réduire la surface d'attaque (hardening) et constitue la première étape essentielle pour sécuriser le service.
 
 ## Disponibilité
-Dès lors qu'un serveur mail existe sur internet, il sera forcément victime d'attaques DOS, ou du moins soumis à un grand nombre de tentatives de connexion.
-Ces connexions risquent de ralentir le serveur et de polluer les logs, agrandissant la taille de ceux-ci.
+Lorsqu'un serveur de messagerie est en ligne, il est inévitablement exposé à des attaques de type DOS (Déni de Service) ou, du moins, à un grand nombre de tentatives de connexion malveillantes. Ces connexions ont le potentiel de ralentir le serveur et de saturer les journaux d'activité, augmentant ainsi leur taille.
 
 ## Confidentialité
-Seuls les utilisateurs ayant un compte pourront se connecter, une authentification sera obligatoire.
-Pour cela, une méthode de login sera sélectionnée et un protocole d'authentification sera mis en place sur notre MSA.
-Il faut s'assurer que les données des mails soient sécurisées ainsi que les mots de passe. Ceux-ci devront être chiffrés pour éviter d'être interceptés.
+L'accès au serveur de messagerie sera réservé aux utilisateurs disposant d'un compte et l'authentification sera obligatoire. À cet effet, une méthode de connexion sera choisie et un protocole d'authentification sera mis en œuvre sur notre MSA (Mail Server Application).
+Il est primordial de garantir la sécurité des données des e-mails ainsi que des mots de passe. Ces derniers doivent être chiffrés pour prévenir toute interception indésirable.
 
 ## Integrité
 Un mail doit pouvoir être vérifiable par son destinataire, il faut garantir qu'il provient bien de nous avec une signature de notre serveur.
 
 ## Propreté du courriel
-Le serveur mail doit pouvoir accepter du courrier venant de l'extérieur mais celui-ci doit être garanti sans virus et sans spam afin de conserver une boite de réception saine.
-Bien qu'il soit évident que les virus sont à interdire, les spams sont tout aussi gênants dans le cadre d'une entreprise car ils entravent le temps de travail d'un employé et prennent de la place, diminuant ainsi la productivité.
+Le serveur de messagerie doit être capable d'accepter des courriers provenant de l'extérieur, mais il est essentiel de garantir qu'ils sont exempts de virus et de spams afin de maintenir une boîte de réception saine.
+Alors qu'il est évident que les virus doivent être strictement interdits, les spams sont tout aussi problématiques dans un environnement professionnel, car ils perturbent le temps de travail des employés et occupent de l'espace, ce qui réduit la productivité.
 
 ## Le serveur ne doit pas servir de relai ouvert
-Seuls les mails provenant du domaine interne sont autorisés à quitter le serveur (@l2-2.ephec-ti.be ou @mail.l2-2.ephec-ti.be).
-Les redirections de mail sont interdites.
+Seuls les e-mails provenant du domaine interne (@l2-2.ephec-ti.be ou @mail.l2-2.ephec-ti.be) sont autorisés à être envoyés depuis le serveur. Les redirections de courrier électronique sont strictement interdites.
 
 ## Usurpation d'identité
 Il faut empêcher l'utilisation de notre nom de domaine par des serveurs tiers pour envoyer des mails.
