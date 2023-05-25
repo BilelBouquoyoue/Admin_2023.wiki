@@ -9,7 +9,7 @@
 * Analyse
 * [Documentation soa interne](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationSoaInterne)
 * [Documentation soa publique](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationSoaPublic)
-* [Sécurité](https://github.com/BilelBouquoyoue/Admin_2023/wiki/AnalyseDns)
+
 
 # Web
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Analyse-web)
