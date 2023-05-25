@@ -40,5 +40,5 @@ Pour l'implémentation nous allons ajouter au Dockerfile soa les lignes suivante
     RUN dnssec-keygen -a RSASHA256 -b 2048 -n ZONE m1-5.ephec-ti.be
     RUN dnssec-keygen -a RSASHA256 -b 2048 -n ZONE -f KSK m1-5.ephec-ti.be
  
-Je crée le fichier [named.conf.local](https://github.com/BilelBouquoyoue/Admin_2023/wiki/named.conf.option)
+Je crée le fichier [named.conf.option](https://github.com/BilelBouquoyoue/Admin_2023/wiki/named.conf.option)
 
