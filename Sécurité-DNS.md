@@ -42,3 +42,14 @@ Pour l'implémentation nous allons ajouter au Dockerfile soa les lignes suivante
  
 Je crée le fichier [named.conf.option](https://github.com/BilelBouquoyoue/Admin_2023/wiki/named.conf.option)
 
+J'ajoute à mon fichier zone les ligne suivantes:
+    ; Enregistrements DNSSEC
+    m1-5.ephec-ti.be. DNSKEY 256 3 8 (
+        AQOyJ4x... // Clé publique DNSKEY 1
+        );
+
+    m1-5.ephec-ti.be. RRSIG DNSKEY 8 2 86400 (
+        20230525120000 20230425120000 12345 m1-5.ephec-ti.be.
+        ABOyJ4x... // Signature DNSKEY 1
+        );
+
