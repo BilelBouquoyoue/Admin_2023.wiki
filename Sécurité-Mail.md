@@ -72,6 +72,7 @@ Amavis va alors retransmettre un message à smtpd toujours par une connexion TCP
 # Sources
 Cours d'administration et système réseau II (EPHEC). Consulté le 15/05/2023
 
-https://irp.nain-t.net/doku.php/200messagerie:020postfix2:060_amavis. Consulté le 19/09/2023
-https://wiki.archlinux.org/title/Amavis Consulté le 22/09/2023
-https://upcloud.com/resources/tutorials/secure-postfix-using-lets-encrypt https://docs.digitalocean.com/support/how-can-i-renew-lets-encrypt-certificates/ Consulté le 22/09/2023
+* https://irp.nain-t.net/doku.php/200messagerie:020postfix2:060_amavis. Consulté le 19/09/2023
+* https://wiki.archlinux.org/title/Amavis Consulté le 22/09/2023
+* https://upcloud.com/resources/tutorials/secure-postfix-using-lets-encrypt Consulté le 22/09/2023
+* https://docs.digitalocean.com/support/how-can-i-renew-lets-encrypt-certificates/ Consulté le 22/09/2023
