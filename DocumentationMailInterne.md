@@ -2,11 +2,22 @@
 
 mail/
 
-    ├── dovecot.conf
+    ├── dovecot
+        └── auth.conf
+        └── dovecot.conf
+
+    ├── amavis
+        └── node_id
+        └── content_filter
+
+    ├── postfix
+        └── certificate.crt
+        └── main.cf
+        └── master.cf
 
     ├── Dockerfile
 
-    └── main.cf
+    └── private.key
 
 # Maintenance
 ## Ajouter un utilisateur
