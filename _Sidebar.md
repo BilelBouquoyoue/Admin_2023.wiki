@@ -19,6 +19,5 @@
 
 # Mail 
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Mail)
-* [Configuration](https://github.com/BilelBouquoyoue/Admin_2023/wiki/ConfigurationMailInterne)
 * [Documentation](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationMailInterne)
 * [Sécurité](https://github.com/BilelBouquoyoue/Admin_2023/wiki/S%C3%A9curit%C3%A9-Mail)
