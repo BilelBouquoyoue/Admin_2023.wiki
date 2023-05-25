@@ -6,7 +6,7 @@
 * [Analyse](https://github.com/BilelBouquoyoue/Admin_2023/wiki/Cloud)
 
 # DNS
-* Analyse
+* Analyse (faite par Mme VAN DEN SCHRIECK)
 * [Documentation soa interne](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationSoaInterne)
 * [Documentation soa publique](https://github.com/BilelBouquoyoue/Admin_2023/wiki/DocumentationSoaPublic)
 * [Sécurité](https://github.com/BilelBouquoyoue/Admin_2023/wiki/S%C3%A9curit%C3%A9-DNS)
