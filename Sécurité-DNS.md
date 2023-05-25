@@ -33,5 +33,11 @@ Support technique | Oui | Oui | Oui | Communauté | Oui
 Coût | Gratuit/payant | Payant | Payant | Gratuit/payant | Payant
 
 Pour la réalisation de ce travail le choix se porte sur le DNSSEC classique que nous avons mis en œuvre nous même.
+
+Pour l'implémentation nous allons ajouter au Dockerfile soa les lignes suivantes pour la génération des clés de signature DNSSEC :
+
+    # Génération des clés de signature DNSSEC
+    RUN dnssec-keygen -a RSASHA256 -b 2048 -n ZONE m1-5.ephec-ti.be
+    RUN dnssec-keygen -a RSASHA256 -b 2048 -n ZONE -f KSK m1-5.ephec-ti.be
  
 
