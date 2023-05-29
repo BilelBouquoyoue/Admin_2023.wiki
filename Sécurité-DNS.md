@@ -37,19 +37,25 @@ Pour la réalisation de ce travail le choix se porte sur le DNSSEC classique que
 Pour l'implémentation nous allons ajouter au Dockerfile soa les lignes suivantes pour la génération des clés de signature DNSSEC :
 
     # Génération des clés de signature DNSSEC
-    RUN dnssec-keygen -a RSASHA256 -b 2048 -n ZONE m1-5.ephec-ti.be
-    RUN dnssec-keygen -a RSASHA256 -b 2048 -n ZONE -f KSK m1-5.ephec-ti.be
+Après avoir lancé mon conteneur je vais dans le dossier dmz/soa j'exécute les commandes suivantes 
+   * dnssec-keygen -a RSASHA256 -b 2048 -n ZONE m1-5.ephec-ti.be
+   * dnssec-keygen -a RSASHA256 -b 2048 -n ZONE -f KSK m1-5.ephec-ti.be
+Les fichiers suivants sont crées
+
+        Km1-5.ephec-ti.be.+008+55303.key   Km1-5.ephec-ti.be.+008+55303.private    
  
+        Km1-5.ephec-ti.be.+008+63362.key    Km1-5.ephec-ti.be.+008+63362.private  
+
 Je crée le fichier [named.conf.option](https://github.com/BilelBouquoyoue/Admin_2023/wiki/named.conf.option)
 
 J'ajoute à mon fichier zone les ligne suivantes:
-    ; Enregistrements DNSSEC
+   ; Enregistrements DNSSEC
     m1-5.ephec-ti.be. DNSKEY 256 3 8 (
-        AQOyJ4x... // Clé publique DNSKEY 1
+         Km1-5.ephec-ti.be.+008+55303.key // Clé publique DNSKEY 1
         );
 
     m1-5.ephec-ti.be. RRSIG DNSKEY 8 2 86400 (
         20230525120000 20230425120000 12345 m1-5.ephec-ti.be.
-        ABOyJ4x... // Signature DNSKEY 1
+         Km1-5.ephec-ti.be.+008+63362.private  // Signature DNSKEY 1
         );
 
