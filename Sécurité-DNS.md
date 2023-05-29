@@ -75,3 +75,5 @@ https://www.skyminds.net/serveur-dedie-mettre-en-place-dnssec/  consulté le 29/
 Cours Administration système II EPHEC ; Consulté le 19/05/2023
 
 https://www.akamai.com/fr/blog/trends/dnssec-how-it-works-key-considerations   Consulté le 19/05/2023
+
+https://hotline.asdrad.com/configurer_dnssec. Consulté le 27/05/2023
