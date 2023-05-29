@@ -61,3 +61,17 @@ J'ajoute à mon fichier zone les ligne suivantes:
          Km1-5.ephec-ti.be.+008+63362.private  // Signature DNSKEY 1
         );
 
+* Signature des enregistrements 
+
+dnssec-signzone -A -N INCREMENT -o m1-5.ephec-ti.be -t m1-5.ephec-ti.be.zone -k ./Km1-5.ephec-ti.be.+008+63362.key -f KSK
+
+
+
+
+# Sources 
+
+https://www.skyminds.net/serveur-dedie-mettre-en-place-dnssec/  consulté le 29/05/2023
+
+Cours Administration système II EPHEC ; Consulté le 19/05/2023
+
+https://www.akamai.com/fr/blog/trends/dnssec-how-it-works-key-considerations
