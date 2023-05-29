@@ -49,7 +49,9 @@ Les fichiers suivants sont crées
 Je crée le fichier [named.conf.option](https://github.com/BilelBouquoyoue/Admin_2023/wiki/named.conf.option)
 
 J'ajoute à mon fichier zone les ligne suivantes:
+
    ; Enregistrements DNSSEC
+    
     m1-5.ephec-ti.be. DNSKEY 256 3 8 (
          Km1-5.ephec-ti.be.+008+55303.key // Clé publique DNSKEY 1
         );
