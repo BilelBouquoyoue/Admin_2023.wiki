@@ -48,7 +48,7 @@ Les fichiers suivants sont crées
 
 Je crée le fichier [named.conf.option](https://github.com/BilelBouquoyoue/Admin_2023/wiki/named.conf.option)
 
-J'ajoute à mon fichier zone les ligne suivantes:
+J'ajoute à mon fichier zone les lignes suivantes:
 
    ; Enregistrements DNSSEC
     
@@ -64,8 +64,6 @@ J'ajoute à mon fichier zone les ligne suivantes:
 * Signature des enregistrements 
 
 dnssec-signzone -A -N INCREMENT -o m1-5.ephec-ti.be -t m1-5.ephec-ti.be.zone -k ./Km1-5.ephec-ti.be.+008+63362.key -f KSK
-
-
 
 
 # Sources 
