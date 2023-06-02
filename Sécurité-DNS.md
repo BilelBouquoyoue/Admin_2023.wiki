@@ -36,34 +36,40 @@ Pour la réalisation de ce travail le choix se porte sur le DNSSEC classique que
 
 Pour l'implémentation nous allons ajouter au Dockerfile soa les lignes suivantes pour la génération des clés de signature DNSSEC :
 
+# Implémentation
+
     # Génération des clés de signature DNSSEC
-Après avoir lancé mon conteneur je vais dans le dossier dmz/soa j'exécute les commandes suivantes 
-   * dnssec-keygen -a RSASHA256 -b 2048 -n ZONE m1-5.ephec-ti.be
-   * dnssec-keygen -a RSASHA256 -b 2048 -n ZONE -f KSK m1-5.ephec-ti.be
-Les fichiers suivants sont crées
 
-        Km1-5.ephec-ti.be.+008+55303.key   Km1-5.ephec-ti.be.+008+55303.private    
- 
-        Km1-5.ephec-ti.be.+008+63362.key    Km1-5.ephec-ti.be.+008+63362.private  
+Étape 1: Configuration de Bind9 pour DNSSEC
+Pour activer le DNSSEC , j'ajoute dans le fichier named.conf dans options les lignes suivantes
 
-Je crée le fichier [named.conf.option](https://github.com/BilelBouquoyoue/Admin_2023/wiki/named.conf.option)
+    dnssec-enable yes;
+    dnssec-validation yes;
 
-J'ajoute à mon fichier zone les lignes suivantes:
+Après avoir lancé mon conteneur je vais 
+* dans le dossier dmz/soa
+* ensuite docker soa_public /bin/bash  ou j'éxécute les commandes suivantes pour la génération des clés
+   * dnssec-keygen -a NSEC3RSASHA1 -b 2048 -n ZONE m1-5.ephec-ti.be
+Cela génère une paire de clés publique/privée pour la zone "m1-5.ephec-ti.be"
 
-   ; Enregistrements DNSSEC
-    
-    m1-5.ephec-ti.be. DNSKEY 256 3 8 (
-         Km1-5.ephec-ti.be.+008+55303.key // Clé publique DNSKEY 1
-        );
+   * dnssec-keygen -a NSEC3RSASHA1 -b 2048 -n ZONE 43.76.45.in-addr.arpa
+Cela génère une autre paire de clé publique/privée pour la zone inverse.
 
-    m1-5.ephec-ti.be. RRSIG DNSKEY 8 2 86400 (
-        20230525120000 20230425120000 12345 m1-5.ephec-ti.be.
-         Km1-5.ephec-ti.be.+008+63362.private  // Signature DNSKEY 1
-        );
+ j'obtiens des fichiers avec des extensions ".key" et ".private". Ces fichiers contiennent respectivement la clé publique et la clé privée associées à chaque zone.
 
-* Signature des enregistrements 
+* Je retourne dans le fichier named.conf pour ajouter les lignes suivantes:
 
-dnssec-signzone -A -N INCREMENT -o m1-5.ephec-ti.be -t m1-5.ephec-ti.be.zone -k ./Km1-5.ephec-ti.be.+008+63362.key -f KSK
+    include "/etc/bind/Km1-5.ephec-ti.be.+*.key";
+    include "/etc/bind/K43.76.45.in-addr.arpa.+*.key";
+Cela permet d'inclure les clés de signature lors de la génération des fichiers de zone signés.
+
+* Signature de la zone "m1-5.ephec-ti.be"
+
+    dnssec-signzone -A -3 $(head -c 1000 /dev/random | sha1sum | cut -b 1-16) -N INCREMENT -o m1-5.ephec-ti.be -t m1-5.ephec-ti.be.zone
+
+* Signature de la zone inverse 
+
+    dnssec-signzone -A -3 $(head -c 1000 /dev/random | sha1sum | cut -b 1-16) -N INCREMENT -o 43.76.45.in-addr.arpa -t m1-5.ephec-ti.be.reverse.zone
 
 
 # Sources 
