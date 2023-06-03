@@ -40,7 +40,7 @@ Pour l'implémentation nous allons ajouter au Dockerfile soa les lignes suivante
 
     # Génération des clés de signature DNSSEC
 
-Étape 1: Configuration de Bind9 pour DNSSEC
+Configuration de Bind9 pour DNSSEC
 Pour activer le DNSSEC , j'ajoute dans le fichier named.conf dans options les lignes suivantes
 
     dnssec-enable yes;
